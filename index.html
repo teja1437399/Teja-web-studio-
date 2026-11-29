@@ -64,7 +64,9 @@ section{padding:90px 0;scroll-margin-top:75px}.section-heading{max-width:720px;t
 .red-label{color:var(--red);font-size:12px;letter-spacing:2px;font-weight:800}.about-text h2{font-family:'Orbitron',sans-serif;font-size:28px;margin:14px 0}
 .about-text p{color:var(--muted);margin-bottom:14px;font-size:14px}
 .features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}.feature{background:#151515;border:1px solid #292929;border-radius:7px;padding:12px;font-size:12px;transition:.3s}.feature:hover{border-color:var(--red);transform:translateY(-3px)}.feature span{color:var(--red);margin-right:7px}
-.services,.projects{background:#0e0e0e;border-top:1px solid #1d1d1d;border-bottom:1px solid #1d1d1d}
+.services,.projects{background:radial-gradient(ellipse at 18% 45%,rgba(255,0,45,.15),transparent 42%),radial-gradient(ellipse at 85% 15%,rgba(255,25,25,.08),transparent 35%),#09090d;border-top:1px solid #24151b;border-bottom:1px solid #24151b;position:relative;overflow:hidden}
+.projects:before{content:"";position:absolute;inset:-20%;pointer-events:none;background-image:radial-gradient(circle,rgba(255,65,85,.75) 1px,transparent 2px),radial-gradient(circle,rgba(255,0,30,.55) 2px,transparent 4px);background-size:95px 95px,170px 170px;background-position:0 0,35px 55px;opacity:.24;animation:emberDrift 22s linear infinite}
+@keyframes emberDrift{to{transform:translate3d(-55px,-90px,0) rotate(8deg)}}
 .service-grid,.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .service-card,.skill-card{background:var(--card);border:1px solid #292929;border-radius:10px;padding:27px 23px;transition:.35s;position:relative;overflow:hidden}
 .service-card:hover,.skill-card:hover{transform:perspective(800px) translateY(-9px) rotateX(5deg) rotateY(-4deg);border-color:var(--red);box-shadow:0 18px 35px #f002}
@@ -72,7 +74,27 @@ section{padding:90px 0;scroll-margin-top:75px}.section-heading{max-width:720px;t
 .service-icon{width:52px;height:52px;display:grid;place-items:center;background:#f001;border:1px solid var(--border);border-radius:10px;font-size:24px;margin-bottom:18px}
 .service-card h3,.skill-card h3{font-size:17px;margin-bottom:9px}.service-card p,.skill-card p{color:var(--muted);font-size:13px}
 .skill-card span{color:var(--red);font-size:25px}.skill-card h3{margin-top:10px}
-.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative;z-index:1}
+.projects .section-heading{position:relative;z-index:1}
+.projects .section-heading h2{letter-spacing:1px;text-shadow:0 0 24px rgba(255,20,50,.3)}
+.project-card{background:linear-gradient(145deg,rgba(30,30,39,.96),rgba(10,10,15,.98));border:1px solid rgba(255,95,115,.38);border-radius:9px;overflow:hidden;transition:transform .45s,border-color .45s,box-shadow .45s;box-shadow:0 8px 25px rgba(0,0,0,.35);position:relative}
+.project-card:before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(120deg,transparent 20%,rgba(255,60,90,.13),transparent 65%);transform:translateX(-120%);transition:transform .8s;z-index:2}
+.project-card:hover:before{transform:translateX(120%)}
+.project-preview{height:170px;position:relative;overflow:hidden;padding:13px;background:radial-gradient(ellipse at 25% 70%,rgba(255,0,40,.2),transparent 45%),linear-gradient(140deg,#191923,#09090e);border-bottom:1px solid rgba(255,70,90,.25);perspective:700px}
+.preview-window{height:100%;border:1px solid rgba(255,255,255,.17);border-radius:5px;background:linear-gradient(135deg,rgba(24,27,38,.97),rgba(10,11,18,.96));box-shadow:0 8px 25px rgba(0,0,0,.45);transform:rotateX(3deg) rotateY(-4deg);transition:transform .5s;overflow:hidden;position:relative}
+.project-card:hover .preview-window{transform:rotateX(0) rotateY(0) translateZ(15px) scale(1.035)}
+.preview-top{height:19px;background:#171923;border-bottom:1px solid #343440;display:flex;align-items:center;gap:4px;padding:0 8px}
+.preview-top i{width:5px;height:5px;border-radius:50%;background:#ff526b;display:block}.preview-top i:nth-child(2){background:#f4b942}.preview-top i:nth-child(3){background:#58d68d}
+.preview-brand{position:absolute;top:31px;left:12px;color:#ff657b;font:700 8px 'Orbitron',sans-serif;letter-spacing:1px}
+.preview-lines{position:absolute;left:12px;top:55px;width:48%;display:grid;gap:7px}
+.preview-lines b{height:5px;border-radius:5px;background:linear-gradient(90deg,#ff334f,rgba(255,255,255,.2));display:block}
+.preview-lines b:nth-child(2){width:75%;background:rgba(255,255,255,.35)}.preview-lines b:nth-child(3){width:55%;background:rgba(255,255,255,.2)}
+.preview-art{position:absolute;right:12px;top:42px;width:34%;height:78px;border:1px solid rgba(255,70,95,.45);border-radius:5px;background:radial-gradient(circle at 50% 40%,rgba(255,30,60,.55),transparent 55%),linear-gradient(145deg,#28202a,#101018);box-shadow:0 0 20px rgba(255,0,45,.12)}
+.preview-art:after{content:"";position:absolute;width:35px;height:35px;border:1px solid rgba(255,80,105,.7);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 14px rgba(255,0,45,.35)}
+.preview-footer{position:absolute;left:12px;bottom:10px;width:calc(100% - 24px);height:13px;border-top:1px solid #343440}
+.preview-footer:after{content:"";display:block;width:35%;height:3px;margin-top:5px;background:#ff3a59;border-radius:5px;box-shadow:0 0 8px #f24}
+.project-info{padding:19px 20px 21px}.project-info h3{font-size:17px}.project-info p{min-height:58px}
+.project-info small{font-size:9px;letter-spacing:2px}
 .project-card{background:#151515;border:1px solid #292929;border-radius:11px;overflow:hidden;transition:.35s}
 .project-card:hover{transform:perspective(900px) translateY(-8px) rotateX(4deg) rotateY(3deg);border-color:var(--red);box-shadow:0 20px 40px #f002}
 .project-visual{height:185px;display:grid;place-items:center;font-size:62px;background:radial-gradient(circle,#f003,transparent 55%),linear-gradient(135deg,#1a1a1a,#090909);border-bottom:1px solid #292929;transition:.35s}
@@ -100,9 +122,10 @@ footer{border-top:1px solid #292929;padding:27px 0;text-align:center;color:var(-
 nav{display:none;position:absolute;top:67px;left:0;right:0;background:#101010;padding:20px 5%;border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;gap:16px}
 nav.active{display:flex}nav a{font-size:14px}.nav-contact{text-align:center}
 .hero{min-height:580px}.hero-content{padding:75px 0}.hero h1{letter-spacing:-1px}.hero p{font-size:14px}.hero:before{right:-310px}.hero:after{right:-230px}.hero-scene{opacity:.22;right:-115px;transform:translateY(-50%) scale(.8)}
-section{padding:70px 0}.about-grid,.projects-grid{grid-template-columns:1fr}.service-grid,.skills-grid{grid-template-columns:1fr}
+section{padding:70px 0}.about-grid{grid-template-columns:1fr}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-grid,.skills-grid{grid-template-columns:1fr}
 .process-grid{grid-template-columns:repeat(2,1fr)}.about-panel{min-height:260px;padding:28px}.about-text h2{font-size:24px}.project-visual{height:165px}
 }
+@media(max-width:480px){.projects-grid{grid-template-columns:1fr}.project-preview{height:185px}.project-info p{min-height:0}}
 @media(max-width:380px){.process-grid,.features{grid-template-columns:1fr}.btn{padding:12px 15px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 @media(max-width:900px){.hero-scene{right:-60px;opacity:.45}}
@@ -163,10 +186,10 @@ section{padding:70px 0}.about-grid,.projects-grid{grid-template-columns:1fr}.ser
 <section class="projects" id="projects"><div class="container">
 <div class="section-heading reveal"><small>OUR WORK</small><h2>Featured Projects</h2><p>Explore our website design demonstrations.</p></div>
 <div class="projects-grid">
-<article class="project-card reveal"><div class="project-visual">🛒</div><div class="project-info"><small>RETAIL WEBSITE</small><h3>Teja Smart Store</h3><p>A modern store website concept with product showcase and customer-friendly design.</p><a class="project-link" href="https://teja1437399.github.io/teja-smart-store/" target="_blank" rel="noopener">View Project ↗</a></div></article>
-<article class="project-card reveal"><div class="project-visual">🥬</div><div class="project-info"><small>GROCERY WEBSITE</small><h3>Sri Lakshmi Grocery Store</h3><p>A grocery store showcase with product details and customer contact options.</p><a class="project-link" href="https://teja1437399.github.io/Sri-Lakshmi-Grocery-/" target="_blank" rel="noopener">View Project ↗</a></div></article>
-<article class="project-card reveal"><div class="project-visual">🍴</div><div class="project-info"><small>RESTAURANT WEBSITE</small><h3>Ruchi Restaurant</h3><p>A restaurant website concept with menu information and WhatsApp contact.</p><a class="project-link" href="https://teja1437399.github.io/ruchi-restaurant/" target="_blank" rel="noopener">View Project ↗</a></div></article>
-<article class="project-card reveal"><div class="project-visual">🧁</div><div class="project-info"><small>BAKERY WEBSITE</small><h3>Good Choice Bakery &amp; Sweets</h3><p>A bakery showcase design for displaying products and business information.</p><a class="project-link" href="https://teja1437399.github.io/best-of-bakerys-demo/" target="_blank" rel="noopener">View Project ↗</a></div></article>
+<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">TEJA SMART STORE</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>RETAIL WEBSITE</small><h3>Teja Smart Store</h3><p>A modern store website concept with product showcase and customer-friendly design.</p><a class="project-link" href="https://teja1437399.github.io/teja-smart-store/" target="_blank" rel="noopener">View Project ↗</a></div></article>
+<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">SRI LAKSHMI GROCERY</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>GROCERY WEBSITE</small><h3>Sri Lakshmi Grocery Store</h3><p>A grocery store showcase with product details and customer contact options.</p><a class="project-link" href="https://teja1437399.github.io/Sri-Lakshmi-Grocery-/" target="_blank" rel="noopener">View Project ↗</a></div></article>
+<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">RUCHI RESTAURANT</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>RESTAURANT WEBSITE</small><h3>Ruchi Restaurant</h3><p>A restaurant website concept with menu information and WhatsApp contact.</p><a class="project-link" href="https://teja1437399.github.io/ruchi-restaurant/" target="_blank" rel="noopener">View Project ↗</a></div></article>
+<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">GOOD CHOICE BAKERY</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>BAKERY WEBSITE</small><h3>Good Choice Bakery &amp; Sweets</h3><p>A bakery showcase design for displaying products and business information.</p><a class="project-link" href="https://teja1437399.github.io/best-of-bakerys-demo/" target="_blank" rel="noopener">View Project ↗</a></div></article>
 </div></div></section>
 <section id="process"><div class="container">
 <div class="section-heading reveal"><small>HOW WE WORK</small><h2>Our Simple Process</h2><p>From your idea to your business website, one step at a time.</p></div>
