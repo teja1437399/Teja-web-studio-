@@ -1,19 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
-<meta name="description" content="Teja Web Studio creates modern, professional and responsive websites for businesses, shops and brands.">
+<meta name="description" content="TEJA WEB STUDIO creates premium business websites, digital wedding invitations, QR invitation cards and modern web experiences.">
 <title>TEJA WEB STUDIO | Digital Experiences</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 :root{--bg:#080808;--card:#151515;--red:#ff2525;--white:#fff;--muted:#a3a3a3;--border:rgba(255,37,37,.23)}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--white);line-height:1.7;overflow-x:hidden}
-a{text-decoration:none;color:inherit} .container{width:min(1150px,90%);margin:auto}
+a{text-decoration:none;color:inherit}
+.container{width:min(1150px,90%);margin:auto}
 ::selection{background:var(--red);color:white}
 body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:45px 45px}
 .ambient{position:fixed;width:350px;height:350px;border-radius:50%;background:rgba(255,0,0,.09);filter:blur(100px);pointer-events:none;z-index:-1;animation:ambientMove 10s ease-in-out infinite alternate}
@@ -22,8 +25,11 @@ body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;bac
 .progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--red);z-index:1000;box-shadow:0 0 15px var(--red)}
 header{position:sticky;top:0;z-index:100;background:rgba(8,8,8,.9);backdrop-filter:blur(18px);border-bottom:1px solid #222}
 .navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-family:'Orbitron',sans-serif;font-size:19px;font-weight:800;letter-spacing:1px}.logo span{color:var(--red);text-shadow:0 0 15px #f005}
-nav{display:flex;align-items:center;gap:22px}nav a{color:#aaa;font-size:13px;font-weight:600;transition:.3s}nav a:hover{color:var(--red)}
+.logo{font-family:'Orbitron',sans-serif;font-size:19px;font-weight:800;letter-spacing:1px}
+.logo span{color:var(--red);text-shadow:0 0 15px #f005}
+nav{display:flex;align-items:center;gap:18px}
+nav a{color:#aaa;font-size:12px;font-weight:600;transition:.3s}
+nav a:hover{color:var(--red)}
 .nav-contact{border:1px solid var(--red);padding:9px 17px;border-radius:5px;color:white}
 .menu-btn{display:none;background:transparent;color:white;border:1px solid var(--border);padding:8px 13px;font-size:21px;border-radius:6px}
 .hero{min-height:670px;display:flex;align-items:center;position:relative;overflow:hidden;isolation:isolate}
@@ -49,132 +55,223 @@ nav{display:flex;align-items:center;gap:22px}nav a{color:#aaa;font-size:13px;fon
 .eyebrow{display:inline-block;padding:8px 16px;border:1px solid var(--border);border-radius:30px;color:#ff7777;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:25px;background:#f001}
 .status-dot{display:inline-block;width:7px;height:7px;background:#ff2929;border-radius:50%;margin-right:8px;box-shadow:0 0 10px red}
 .hero h1{font-family:'Orbitron',sans-serif;font-size:clamp(37px,7vw,75px);line-height:1.2;letter-spacing:-2px;margin-bottom:25px}
-.hero h1 span{color:var(--red);text-shadow:0 0 30px #f005}.hero p{max-width:620px;color:var(--muted);font-size:16px;margin-bottom:32px}
-.buttons{display:flex;flex-wrap:wrap;gap:14px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:14px 23px;font-size:13px;font-weight:800;border-radius:5px;transition:.3s}
-.btn-red{background:var(--red);color:white;box-shadow:0 0 20px #f004}.btn-red:hover{background:#d80000;transform:translateY(-4px);box-shadow:0 0 35px #f008}
-.btn-outline{border:1px solid #444;color:white}.btn-outline:hover{border-color:var(--red);color:var(--red);transform:translateY(-4px)}
-section{padding:90px 0;scroll-margin-top:75px}.section-heading{max-width:720px;text-align:center;margin:0 auto 48px}
+.hero h1 span{color:var(--red);text-shadow:0 0 30px #f005}
+.hero p{max-width:620px;color:var(--muted);font-size:16px;margin-bottom:32px}
+.buttons{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:14px 23px;font-size:13px;font-weight:800;border-radius:5px;transition:.3s}
+.btn-red{background:var(--red);color:white;box-shadow:0 0 20px #f004}
+.btn-red:hover{background:#d80000;transform:translateY(-4px);box-shadow:0 0 35px #f008}
+.btn-outline{border:1px solid #444;color:white}
+.btn-outline:hover{border-color:var(--red);color:var(--red);transform:translateY(-4px)}
+section{padding:90px 0;scroll-margin-top:85px}
+.section-heading{max-width:720px;text-align:center;margin:0 auto 48px}
 .section-heading small{color:var(--red);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}
 .section-heading h2{font-family:'Orbitron',sans-serif;font-size:clamp(26px,5vw,40px);margin:14px 0}
 .section-heading p{color:var(--muted);font-size:14px}
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.show{opacity:1;transform:none}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
 .about-panel{min-height:340px;border:1px solid var(--border);border-radius:14px;padding:38px;background:radial-gradient(circle at 50% 30%,#f002,transparent 45%),#111;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
-.big-mark{font-family:'Orbitron',sans-serif;font-size:95px;color:var(--red);text-shadow:0 0 35px #f008}.about-panel h3{font-size:22px}.about-panel p{color:var(--muted);margin-top:10px}
-.red-label{color:var(--red);font-size:12px;letter-spacing:2px;font-weight:800}.about-text h2{font-family:'Orbitron',sans-serif;font-size:28px;margin:14px 0}
+.big-mark{font-family:'Orbitron',sans-serif;font-size:95px;color:var(--red);text-shadow:0 0 35px #f008}
+.about-panel h3{font-size:22px}.about-panel p{color:var(--muted);margin-top:10px}
+.red-label{color:var(--red);font-size:12px;letter-spacing:2px;font-weight:800}
+.about-text h2{font-family:'Orbitron',sans-serif;font-size:28px;margin:14px 0}
 .about-text p{color:var(--muted);margin-bottom:14px;font-size:14px}
-.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}.feature{background:#151515;border:1px solid #292929;border-radius:7px;padding:12px;font-size:12px;transition:.3s}.feature:hover{border-color:var(--red);transform:translateY(-3px)}.feature span{color:var(--red);margin-right:7px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}
+.feature{background:#151515;border:1px solid #292929;border-radius:7px;padding:12px;font-size:12px;transition:.3s}
+.feature:hover{border-color:var(--red);transform:translateY(-3px)}
+.feature span{color:var(--red);margin-right:7px}
 .services,.projects{background:radial-gradient(ellipse at 18% 45%,rgba(255,0,45,.15),transparent 42%),radial-gradient(ellipse at 85% 15%,rgba(255,25,25,.08),transparent 35%),#09090d;border-top:1px solid #24151b;border-bottom:1px solid #24151b;position:relative;overflow:hidden}
 .projects:before{content:"";position:absolute;inset:-20%;pointer-events:none;background-image:radial-gradient(circle,rgba(255,65,85,.75) 1px,transparent 2px),radial-gradient(circle,rgba(255,0,30,.55) 2px,transparent 4px);background-size:95px 95px,170px 170px;background-position:0 0,35px 55px;opacity:.24;animation:emberDrift 22s linear infinite}
 @keyframes emberDrift{to{transform:translate3d(-55px,-90px,0) rotate(8deg)}}
 .service-grid,.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .service-card,.skill-card{background:var(--card);border:1px solid #292929;border-radius:10px;padding:27px 23px;transition:.35s;position:relative;overflow:hidden}
 .service-card:hover,.skill-card:hover{transform:perspective(800px) translateY(-9px) rotateX(5deg) rotateY(-4deg);border-color:var(--red);box-shadow:0 18px 35px #f002}
-.service-card,.skill-card,.project-card{transform-style:preserve-3d;will-change:transform}
 .service-icon{width:52px;height:52px;display:grid;place-items:center;background:#f001;border:1px solid var(--border);border-radius:10px;font-size:24px;margin-bottom:18px}
-.service-card h3,.skill-card h3{font-size:17px;margin-bottom:9px}.service-card p,.skill-card p{color:var(--muted);font-size:13px}
-.skill-card span{color:var(--red);font-size:25px}.skill-card h3{margin-top:10px}
+.service-card h3,.skill-card h3{font-size:17px;margin-bottom:9px}
+.service-card p,.skill-card p{color:var(--muted);font-size:13px}
+.skill-card span{color:var(--red);font-size:25px}
+.skill-card h3{margin-top:10px}
 .projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative;z-index:1}
 .projects .section-heading{position:relative;z-index:1}
 .projects .section-heading h2{letter-spacing:1px;text-shadow:0 0 24px rgba(255,20,50,.3)}
-.project-card{background:linear-gradient(145deg,rgba(30,30,39,.96),rgba(10,10,15,.98));border:1px solid rgba(255,95,115,.38);border-radius:9px;overflow:hidden;transition:transform .45s,border-color .45s,box-shadow .45s;box-shadow:0 8px 25px rgba(0,0,0,.35);position:relative}
+.project-card{background:linear-gradient(145deg,rgba(30,30,39,.96),rgba(10,10,15,.98));border:1px solid rgba(255,95,115,.38);border-radius:9px;overflow:hidden;transition:transform .45s,border-color .45s,box-shadow .45s;box-shadow:0 8px 25px rgba(0,0,0,.35);position:relative;transform-style:preserve-3d}
 .project-card:before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(120deg,transparent 20%,rgba(255,60,90,.13),transparent 65%);transform:translateX(-120%);transition:transform .8s;z-index:2}
 .project-card:hover:before{transform:translateX(120%)}
 .project-preview{height:170px;position:relative;overflow:hidden;padding:13px;background:radial-gradient(ellipse at 25% 70%,rgba(255,0,40,.2),transparent 45%),linear-gradient(140deg,#191923,#09090e);border-bottom:1px solid rgba(255,70,90,.25);perspective:700px}
 .preview-window{height:100%;border:1px solid rgba(255,255,255,.17);border-radius:5px;background:linear-gradient(135deg,rgba(24,27,38,.97),rgba(10,11,18,.96));box-shadow:0 8px 25px rgba(0,0,0,.45);transform:rotateX(3deg) rotateY(-4deg);transition:transform .5s;overflow:hidden;position:relative}
 .project-card:hover .preview-window{transform:rotateX(0) rotateY(0) translateZ(15px) scale(1.035)}
 .preview-top{height:19px;background:#171923;border-bottom:1px solid #343440;display:flex;align-items:center;gap:4px;padding:0 8px}
-.preview-top i{width:5px;height:5px;border-radius:50%;background:#ff526b;display:block}.preview-top i:nth-child(2){background:#f4b942}.preview-top i:nth-child(3){background:#58d68d}
+.preview-top i{width:5px;height:5px;border-radius:50%;background:#ff526b;display:block}
+.preview-top i:nth-child(2){background:#f4b942}.preview-top i:nth-child(3){background:#58d68d}
 .preview-brand{position:absolute;top:31px;left:12px;color:#ff657b;font:700 8px 'Orbitron',sans-serif;letter-spacing:1px}
 .preview-lines{position:absolute;left:12px;top:55px;width:48%;display:grid;gap:7px}
 .preview-lines b{height:5px;border-radius:5px;background:linear-gradient(90deg,#ff334f,rgba(255,255,255,.2));display:block}
-.preview-lines b:nth-child(2){width:75%;background:rgba(255,255,255,.35)}.preview-lines b:nth-child(3){width:55%;background:rgba(255,255,255,.2)}
+.preview-lines b:nth-child(2){width:75%;background:rgba(255,255,255,.35)}
+.preview-lines b:nth-child(3){width:55%;background:rgba(255,255,255,.2)}
 .preview-art{position:absolute;right:12px;top:42px;width:34%;height:78px;border:1px solid rgba(255,70,95,.45);border-radius:5px;background:radial-gradient(circle at 50% 40%,rgba(255,30,60,.55),transparent 55%),linear-gradient(145deg,#28202a,#101018);box-shadow:0 0 20px rgba(255,0,45,.12)}
 .preview-art:after{content:"";position:absolute;width:35px;height:35px;border:1px solid rgba(255,80,105,.7);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 14px rgba(255,0,45,.35)}
 .preview-footer{position:absolute;left:12px;bottom:10px;width:calc(100% - 24px);height:13px;border-top:1px solid #343440}
 .preview-footer:after{content:"";display:block;width:35%;height:3px;margin-top:5px;background:#ff3a59;border-radius:5px;box-shadow:0 0 8px #f24}
-.project-info{padding:19px 20px 21px}.project-info h3{font-size:17px}.project-info p{min-height:58px}
-.project-info small{font-size:9px;letter-spacing:2px}
-.project-card{background:#151515;border:1px solid #292929;border-radius:11px;overflow:hidden;transition:.35s}
-.project-card:hover{transform:perspective(900px) translateY(-8px) rotateX(4deg) rotateY(3deg);border-color:var(--red);box-shadow:0 20px 40px #f002}
-.project-visual{height:185px;display:grid;place-items:center;font-size:62px;background:radial-gradient(circle,#f003,transparent 55%),linear-gradient(135deg,#1a1a1a,#090909);border-bottom:1px solid #292929;transition:.35s}
-.project-card:hover .project-visual{background:radial-gradient(circle,#f005,transparent 60%),#111}
-.project-info{padding:23px}.project-info small{color:var(--red);letter-spacing:2px;text-transform:uppercase;font-size:10px;font-weight:800}
-.project-info h3{font-size:19px;margin:9px 0}.project-info p{color:var(--muted);font-size:13px;margin-bottom:16px}
-.project-link{color:#ff5555;font-size:13px;font-weight:800}.project-link:hover{color:white}
+.project-info{padding:21px}
+.project-info h3{font-size:17px;margin:9px 0}
+.project-info p{min-height:58px;color:var(--muted);font-size:13px;margin-bottom:16px}
+.project-info small{font-size:9px;letter-spacing:2px;color:var(--red);font-weight:800}
+.project-link{color:#ff5555;font-size:13px;font-weight:800}
+.project-link:hover{color:white}
+.wedding-card{border-color:rgba(219,170,90,.55);background:linear-gradient(145deg,#21191b,#100d10)}
+.wedding-card:hover{border-color:#e5b86a;box-shadow:0 20px 45px rgba(218,165,85,.13)}
+.wedding-preview{height:170px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,rgba(255,194,115,.24),transparent 55%),linear-gradient(135deg,#35191e,#120d12);border-bottom:1px solid rgba(229,184,106,.3)}
+.wedding-frame{width:78%;height:82%;border:1px solid #d9ad65;outline:1px solid rgba(217,173,101,.25);outline-offset:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;box-shadow:0 0 35px rgba(225,174,90,.12);animation:weddingGlow 4s ease-in-out infinite}
+.wedding-frame .ganesha{font-size:25px;color:#e8c27d}
+.wedding-frame strong{font-family:Georgia,serif;color:#f5d9a0;font-size:14px;letter-spacing:1px;margin:5px 0}
+.wedding-frame span{font-family:Georgia,serif;color:#f2c77f;font-size:9px;letter-spacing:2px}
+.wedding-frame i{width:65%;height:1px;background:linear-gradient(90deg,transparent,#d9ad65,transparent);margin:7px 0}
+@keyframes weddingGlow{50%{box-shadow:0 0 45px rgba(225,174,90,.25);transform:scale(1.015)}}
+.wedding-card .project-info small{color:#e6bb72}
+.wedding-card .project-link{color:#edc47e}
+.wedding-card .project-link:hover{color:white}
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .process-card{background:#141414;border:1px solid #292929;border-radius:9px;padding:23px 18px;transition:.3s}
 .process-card:hover{border-color:var(--red);transform:translateY(-5px)}
 .process-number{font-family:'Orbitron',sans-serif;font-size:32px;color:var(--red)}
-.process-card h3{font-size:16px;margin:9px 0}.process-card p{color:var(--muted);font-size:12px}
-.faq-list{max-width:800px;margin:auto}details{background:#151515;border:1px solid #292929;padding:18px 21px;margin-bottom:11px;border-radius:8px}details[open]{border-color:var(--red)}
-summary{cursor:pointer;font-weight:700;font-size:14px}details p{color:var(--muted);padding-top:12px;font-size:13px}
+.process-card h3{font-size:16px;margin:9px 0}
+.process-card p{color:var(--muted);font-size:12px}
+.faq-list{max-width:800px;margin:auto}
+details{background:#151515;border:1px solid #292929;padding:18px 21px;margin-bottom:11px;border-radius:8px}
+details[open]{border-color:var(--red)}
+summary{cursor:pointer;font-weight:700;font-size:14px}
+details p{color:var(--muted);padding-top:12px;font-size:13px}
 .contact{text-align:center;background:radial-gradient(ellipse at 50% 100%,#f002,transparent 60%),#101010;border-top:1px solid #292929}
-.contact-content{max-width:750px;margin:auto}.contact-content h2{font-family:'Orbitron',sans-serif;font-size:clamp(27px,5vw,43px);margin:17px 0}
-.contact-content p{color:var(--muted);font-size:14px;margin-bottom:27px}.contact .buttons{justify-content:center}
+.contact-content{max-width:750px;margin:auto}
+.contact-content h2{font-family:'Orbitron',sans-serif;font-size:clamp(27px,5vw,43px);margin:17px 0}
+.contact-content p{color:var(--muted);font-size:14px;margin-bottom:27px}
+.contact .buttons{justify-content:center}
 .contact-number{color:#ff6969;margin-top:20px;font-weight:700;letter-spacing:1px}
-footer{border-top:1px solid #292929;padding:27px 0;text-align:center;color:var(--muted);font-size:12px}footer strong{color:var(--red)}
+footer{border-top:1px solid #292929;padding:27px 0;text-align:center;color:var(--muted);font-size:12px}
+footer strong{color:var(--red)}
 .whatsapp-float{position:fixed;right:20px;bottom:20px;width:56px;height:56px;display:grid;place-items:center;background:#20c969;color:white;border-radius:50%;font-size:27px;z-index:200;box-shadow:0 0 22px #20c96555;transition:.3s;animation:pulse 2s infinite}
-.whatsapp-float:hover{transform:scale(1.1)}@keyframes pulse{50%{box-shadow:0 0 0 12px #20c90000}}
-@media(max-width:850px){nav{gap:12px}nav a{font-size:11px}.service-grid,.skills-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr)}}
+.whatsapp-float:hover{transform:scale(1.1)}
+@keyframes pulse{50%{box-shadow:0 0 0 12px #20c90000}}
+@media(max-width:850px){
+nav{gap:10px}nav a{font-size:11px}
+.service-grid,.skills-grid{grid-template-columns:repeat(2,1fr)}
+.process-grid{grid-template-columns:repeat(2,1fr)}
+}
 @media(max-width:650px){
 .navbar{min-height:67px}.logo{font-size:15px}.menu-btn{display:block;cursor:pointer}
 nav{display:none;position:absolute;top:67px;left:0;right:0;background:#101010;padding:20px 5%;border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;gap:16px}
 nav.active{display:flex}nav a{font-size:14px}.nav-contact{text-align:center}
-.hero{min-height:580px}.hero-content{padding:75px 0}.hero h1{letter-spacing:-1px}.hero p{font-size:14px}.hero:before{right:-310px}.hero:after{right:-230px}.hero-scene{opacity:.22;right:-115px;transform:translateY(-50%) scale(.8)}
-section{padding:70px 0}.about-grid{grid-template-columns:1fr}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-grid,.skills-grid{grid-template-columns:1fr}
-.process-grid{grid-template-columns:repeat(2,1fr)}.about-panel{min-height:260px;padding:28px}.about-text h2{font-size:24px}.project-visual{height:165px}
+.hero{min-height:580px}.hero-content{padding:75px 0}
+.hero h1{letter-spacing:-1px}.hero p{font-size:14px}
+.hero:before{right:-310px}.hero:after{right:-230px}
+.hero-scene{opacity:.22;right:-115px;transform:translateY(-50%) scale(.8)}
+section{padding:70px 0}
+.about-grid{grid-template-columns:1fr}
+.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.service-grid,.skills-grid{grid-template-columns:1fr}
+.process-grid{grid-template-columns:repeat(2,1fr)}
+.about-panel{min-height:260px;padding:28px}
+.about-text h2{font-size:24px}
 }
-@media(max-width:480px){.projects-grid{grid-template-columns:1fr}.project-preview{height:185px}.project-info p{min-height:0}}
-@media(max-width:380px){.process-grid,.features{grid-template-columns:1fr}.btn{padding:12px 15px;font-size:12px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+@media(max-width:480px){
+.projects-grid{grid-template-columns:1fr}
+.project-preview,.wedding-preview{height:185px}
+.project-info p{min-height:0}
+}
+@media(max-width:380px){
+.process-grid,.features{grid-template-columns:1fr}
+.btn{padding:12px 15px;font-size:12px}
+}
 @media(max-width:900px){.hero-scene{right:-60px;opacity:.45}}
-
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
 </style>
 </head>
+
 <body>
-<div class="progress" id="progress"></div><div class="ambient one"></div><div class="ambient two"></div>
-<header><div class="container navbar">
+<div class="progress" id="progress"></div>
+<div class="ambient one"></div><div class="ambient two"></div>
+
+<header>
+<div class="container navbar">
 <a href="#home" class="logo">TEJA <span>WEB STUDIO.</span></a>
 <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
 <nav id="navMenu">
-<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact" class="nav-contact">Contact ↗</a>
-</nav></div></header>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#process">Process</a>
+<a href="#faq">FAQ</a>
+<a href="#contact" class="nav-contact">Contact ↗</a>
+</nav>
+</div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="hero-scene" aria-hidden="true">
+<section class="hero" id="home">
+<div class="hero-scene" aria-hidden="true">
 <div class="orbit-ring"></div><div class="orbit-ring two"></div>
 <div class="cube-wrap"><div class="cube">
 <div class="cube-face front"></div><div class="cube-face back"></div>
 <div class="cube-face right"></div><div class="cube-face left"></div>
 <div class="cube-face top"></div><div class="cube-face bottom"></div>
-<div class="cube-core"></div></div></div></div>
-<div class="container"><div class="hero-content">
+<div class="cube-core"></div>
+</div></div></div>
+
+<div class="container">
+<div class="hero-content">
 <span class="eyebrow"><span class="status-dot"></span>Creative Digital Studio</span>
 <h1>BUILDING<br>DIGITAL<br><span>EXPERIENCES.</span></h1>
 <p>We create modern, professional and mobile-friendly websites that help businesses establish their online presence and connect with customers.</p>
 <div class="buttons">
 <a class="btn btn-red" href="https://wa.me/918185961687?text=Hello%20Teja%20Web%20Studio%2C%20I%20need%20a%20website." target="_blank" rel="noopener">Let's Talk ↗</a>
 <a class="btn btn-outline" href="#projects">Explore Projects ↓</a>
-</div></div></div></section>
+</div>
+</div></div></section>
+
 <section id="about"><div class="container about-grid">
-<div class="about-panel reveal"><div class="big-mark">T.</div><h3>Ideas Into Digital Experiences.</h3><p>Creative design. Modern websites. Useful solutions.</p></div>
-<div class="about-text reveal"><span class="red-label">ABOUT TEJA WEB STUDIO</span><h2>Making Businesses Stand Out Online.</h2>
+<div class="about-panel reveal">
+<div class="big-mark">T.</div>
+<h3>Ideas Into Digital Experiences.</h3>
+<p>Creative design. Modern websites. Useful solutions.</p>
+</div>
+<div class="about-text reveal">
+<span class="red-label">ABOUT TEJA WEB STUDIO</span>
+<h2>Making Businesses Stand Out Online.</h2>
 <p>Teja Web Studio focuses on creating attractive and easy-to-use websites for local shops, restaurants, bakeries and small businesses.</p>
-<p>Our goal is to give every business a professional online presence through thoughtful design, useful information and simple customer contact.</p>
-<div class="features"><div class="feature"><span>✦</span>Mobile Friendly</div><div class="feature"><span>✦</span>Modern Design</div><div class="feature"><span>✦</span>Fast Loading</div><div class="feature"><span>✦</span>WhatsApp Contact</div></div></div>
-</div></section>
+<p>We also create digital wedding invitations that help families share their special occasions through elegant, mobile-friendly experiences.</p>
+<div class="features">
+<div class="feature"><span>✦</span>Mobile Friendly</div>
+<div class="feature"><span>✦</span>Modern Design</div>
+<div class="feature"><span>✦</span>Fast Loading</div>
+<div class="feature"><span>✦</span>WhatsApp Contact</div>
+</div></div></div></section>
+
 <section class="services" id="services"><div class="container">
-<div class="section-heading reveal"><small>WHAT WE DO</small><h2>Our Services</h2><p>Digital solutions designed to help your business stand out.</p></div>
+<div class="section-heading reveal">
+<small>WHAT WE DO</small><h2>Our Services</h2>
+<p>Digital solutions designed to help your business and special occasions stand out.</p>
+</div>
 <div class="service-grid">
 <div class="service-card reveal"><div class="service-icon">🌐</div><h3>Business Websites</h3><p>Professional websites to introduce your shop, business, services and contact details.</p></div>
+<div class="service-card reveal"><div class="service-icon">💍</div><h3>Digital Wedding Invitations</h3><p>Elegant wedding invitation websites with animations, music, countdowns and venue links.</p></div>
+<div class="service-card reveal"><div class="service-icon">🎟️</div><h3>QR Invitation Cards</h3><p>Beautiful digital invitation cards with scannable QR codes that open the wedding invitation.</p></div>
 <div class="service-card reveal"><div class="service-icon">🍽️</div><h3>Restaurant Websites</h3><p>Restaurant pages with menu details, photos, location and customer contact.</p></div>
 <div class="service-card reveal"><div class="service-icon">🛍️</div><h3>Store Websites</h3><p>Product showcase websites for grocery stores, retail shops and local businesses.</p></div>
 <div class="service-card reveal"><div class="service-icon">📱</div><h3>Responsive Design</h3><p>Layouts designed to adjust to smartphones, tablets and desktop screens.</p></div>
 <div class="service-card reveal"><div class="service-icon">📍</div><h3>Business Information</h3><p>Display business addresses, working hours, services and useful information.</p></div>
 <div class="service-card reveal"><div class="service-icon">💬</div><h3>WhatsApp Integration</h3><p>Help customers contact your business directly through WhatsApp.</p></div>
 </div></div></section>
+
 <section id="skills"><div class="container">
-<div class="section-heading reveal"><small>OUR TECHNICAL FOCUS</small><h2>Web Development</h2><p>Core technologies and design areas used in our website projects.</p></div>
+<div class="section-heading reveal">
+<small>OUR TECHNICAL FOCUS</small><h2>Web Development</h2>
+<p>Core technologies and design areas used in our website projects.</p>
+</div>
 <div class="skills-grid">
 <div class="skill-card reveal"><span>⌘</span><h3>HTML5</h3><p>Website structure and meaningful content organization.</p></div>
 <div class="skill-card reveal"><span>✦</span><h3>CSS3</h3><p>Modern styling, responsive layouts and visual effects.</p></div>
@@ -183,47 +280,164 @@ section{padding:70px 0}.about-grid{grid-template-columns:1fr}.projects-grid{grid
 <div class="skill-card reveal"><span>◈</span><h3>UI Design</h3><p>Clean layouts and attractive user interfaces.</p></div>
 <div class="skill-card reveal"><span>↗</span><h3>GitHub Pages</h3><p>Publishing and hosting static website projects.</p></div>
 </div></div></section>
+
 <section class="projects" id="projects"><div class="container">
-<div class="section-heading reveal"><small>OUR WORK</small><h2>Featured Projects</h2><p>Explore our website design demonstrations.</p></div>
+<div class="section-heading reveal">
+<small>OUR WORK</small><h2>Featured Projects</h2>
+<p>Explore our website design projects and digital invitation experience.</p>
+</div>
+
 <div class="projects-grid">
-<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">TEJA SMART STORE</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>RETAIL WEBSITE</small><h3>Teja Smart Store</h3><p>A modern store website concept with product showcase and customer-friendly design.</p><a class="project-link" href="https://teja1437399.github.io/teja-smart-store/" target="_blank" rel="noopener">View Project ↗</a></div></article>
-<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">SRI LAKSHMI GROCERY</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>GROCERY WEBSITE</small><h3>Sri Lakshmi Grocery Store</h3><p>A grocery store showcase with product details and customer contact options.</p><a class="project-link" href="https://teja1437399.github.io/Sri-Lakshmi-Grocery-/" target="_blank" rel="noopener">View Project ↗</a></div></article>
-<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">RUCHI RESTAURANT</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>RESTAURANT WEBSITE</small><h3>Ruchi Restaurant</h3><p>A restaurant website concept with menu information and WhatsApp contact.</p><a class="project-link" href="https://teja1437399.github.io/ruchi-restaurant/" target="_blank" rel="noopener">View Project ↗</a></div></article>
-<article class="project-card reveal"><div class="project-preview"><div class="preview-window"><div class="preview-top"><i></i><i></i><i></i></div><div class="preview-brand">GOOD CHOICE BAKERY</div><div class="preview-lines"><b></b><b></b><b></b></div><div class="preview-art"></div><div class="preview-footer"></div></div></div><div class="project-info"><small>BAKERY WEBSITE</small><h3>Good Choice Bakery &amp; Sweets</h3><p>A bakery showcase design for displaying products and business information.</p><a class="project-link" href="https://teja1437399.github.io/best-of-bakerys-demo/" target="_blank" rel="noopener">View Project ↗</a></div></article>
+
+<article class="project-card wedding-card reveal">
+<div class="wedding-preview">
+<div class="wedding-frame">
+<div class="ganesha">ॐ</div>
+<strong>Wedding Invitation</strong>
+<i></i>
+<span>SHANDILYA VENKAT</span>
+<span>&amp;</span>
+<span>JYOTHI LATHA</span>
+</div>
+</div>
+<div class="project-info">
+<small>WEDDING INVITATION WEBSITE</small>
+<h3>Shandilya Venkat &amp; Jyothi Latha</h3>
+<p>A traditional digital wedding invitation featuring a 3D golden envelope, background music, wedding countdown and venue details.</p>
+<a class="project-link" href="https://teja1437399.github.io/shandilya-jyothi-wedding-invitation-/" target="_blank" rel="noopener">View Wedding Invitation ↗</a>
+</div>
+</article>
+
+<article class="project-card reveal">
+<div class="project-preview"><div class="preview-window">
+<div class="preview-top"><i></i><i></i><i></i></div>
+<div class="preview-brand">TEJA SMART STORE</div>
+<div class="preview-lines"><b></b><b></b><b></b></div>
+<div class="preview-art"></div><div class="preview-footer"></div>
+</div></div>
+<div class="project-info">
+<small>RETAIL WEBSITE</small><h3>Teja Smart Store</h3>
+<p>A modern store website concept with product showcase and customer-friendly design.</p>
+<a class="project-link" href="https://teja1437399.github.io/teja-smart-store/" target="_blank" rel="noopener">View Project ↗</a>
+</div></article>
+
+<article class="project-card reveal">
+<div class="project-preview"><div class="preview-window">
+<div class="preview-top"><i></i><i></i><i></i></div>
+<div class="preview-brand">SRI LAKSHMI GROCERY</div>
+<div class="preview-lines"><b></b><b></b><b></b></div>
+<div class="preview-art"></div><div class="preview-footer"></div>
+</div></div>
+<div class="project-info">
+<small>GROCERY WEBSITE</small><h3>Sri Lakshmi Grocery Store</h3>
+<p>A grocery store showcase with product details and customer contact options.</p>
+<a class="project-link" href="https://teja1437399.github.io/Sri-Lakshmi-Grocery-/" target="_blank" rel="noopener">View Project ↗</a>
+</div></article>
+
+<article class="project-card reveal">
+<div class="project-preview"><div class="preview-window">
+<div class="preview-top"><i></i><i></i><i></i></div>
+<div class="preview-brand">RUCHI RESTAURANT</div>
+<div class="preview-lines"><b></b><b></b><b></b></div>
+<div class="preview-art"></div><div class="preview-footer"></div>
+</div></div>
+<div class="project-info">
+<small>RESTAURANT WEBSITE</small><h3>Ruchi Restaurant</h3>
+<p>A restaurant website concept with menu information and WhatsApp contact.</p>
+<a class="project-link" href="https://teja1437399.github.io/ruchi-restaurant/" target="_blank" rel="noopener">View Project ↗</a>
+</div></article>
+
+<article class="project-card reveal">
+<div class="project-preview"><div class="preview-window">
+<div class="preview-top"><i></i><i></i><i></i></div>
+<div class="preview-brand">GOOD CHOICE BAKERY</div>
+<div class="preview-lines"><b></b><b></b><b></b></div>
+<div class="preview-art"></div><div class="preview-footer"></div>
+</div></div>
+<div class="project-info">
+<small>BAKERY WEBSITE</small><h3>Good Choice Bakery &amp; Sweets</h3>
+<p>A bakery showcase design for displaying products and business information.</p>
+<a class="project-link" href="https://teja1437399.github.io/best-of-bakerys-demo/" target="_blank" rel="noopener">View Project ↗</a>
+</div></article>
+
 </div></div></section>
+
 <section id="process"><div class="container">
-<div class="section-heading reveal"><small>HOW WE WORK</small><h2>Our Simple Process</h2><p>From your idea to your business website, one step at a time.</p></div>
+<div class="section-heading reveal">
+<small>HOW WE WORK</small><h2>Our Simple Process</h2>
+<p>From your idea to your business website, one step at a time.</p>
+</div>
 <div class="process-grid">
 <div class="process-card reveal"><div class="process-number">01</div><h3>Understand</h3><p>Understand your business and the website you need.</p></div>
 <div class="process-card reveal"><div class="process-number">02</div><h3>Plan &amp; Design</h3><p>Plan the layout and create a suitable design.</p></div>
 <div class="process-card reveal"><div class="process-number">03</div><h3>Build</h3><p>Develop the website and make it mobile-friendly.</p></div>
 <div class="process-card reveal"><div class="process-number">04</div><h3>Launch</h3><p>Publish the website after review and approval.</p></div>
 </div></div></section>
+
 <section id="faq"><div class="container">
-<div class="section-heading reveal"><small>FAQ</small><h2>Frequently Asked Questions</h2><p>Useful information before starting your website.</p></div>
+<div class="section-heading reveal">
+<small>FAQ</small><h2>Frequently Asked Questions</h2>
+<p>Useful information before starting your website or digital invitation.</p>
+</div>
 <div class="faq-list reveal">
-<details><summary>What type of websites do you create?</summary><p>We create websites for shops, grocery stores, restaurants, bakeries and other small businesses.</p></details>
+<details><summary>What type of websites do you create?</summary><p>We create websites for shops, grocery stores, restaurants, bakeries and other small businesses. We also create digital wedding invitation websites.</p></details>
+<details><summary>Can you create a digital wedding invitation?</summary><p>Yes. We can create a digital wedding invitation website with names, event details, countdown, music and venue links.</p></details>
+<details><summary>Can you create a QR code for the invitation?</summary><p>Yes. A QR code can be created to open the published wedding invitation website when scanned.</p></details>
 <details><summary>Will my website work on mobile phones?</summary><p>Yes. Our website designs are made to adjust to mobile phones, tablets and desktop screens.</p></details>
 <details><summary>Can customers contact my business through WhatsApp?</summary><p>Yes. WhatsApp contact buttons can be included so customers can start a chat with your business.</p></details>
-<details><summary>How can I discuss a website project?</summary><p>Contact Teja Web Studio through WhatsApp and share your business requirements.</p></details>
+<details><summary>How can I discuss a project?</summary><p>Contact Teja Web Studio through WhatsApp and share your requirements.</p></details>
 </div></div></section>
-<section class="contact" id="contact"><div class="container contact-content reveal">
-<span class="eyebrow">LET'S WORK TOGETHER</span><h2>Have a Project in Mind?</h2>
-<p>Let's discuss how a professional website can help your business build a stronger online presence.</p>
-<div class="buttons"><a class="btn btn-red" href="https://wa.me/918185961687?text=Hello%20Teja%20Web%20Studio%2C%20I%20am%20interested%20in%20creating%20a%20website." target="_blank" rel="noopener">Contact on WhatsApp ↗</a></div>
+
+<section class="contact" id="contact">
+<div class="container contact-content reveal">
+<span class="eyebrow">LET'S WORK TOGETHER</span>
+<h2>Have a Project in Mind?</h2>
+<p>Whether you need a business website or a digital wedding invitation, let's discuss your idea.</p>
+<div class="buttons">
+<a class="btn btn-red" href="https://wa.me/918185961687?text=Hello%20Teja%20Web%20Studio%2C%20I%20am%20interested%20in%20a%20website%20or%20digital%20invitation." target="_blank" rel="noopener">Contact on WhatsApp ↗</a>
+</div>
 <div class="contact-number">+91 81859 61687</div>
 </div></section>
 </main>
-<footer><div class="container">© <span id="year"></span> <strong>TEJA WEB STUDIO.</strong> All Rights Reserved.</div></footer>
+
+<footer>
+<div class="container">© <span id="year"></span> <strong>TEJA WEB STUDIO.</strong> All Rights Reserved.</div>
+</footer>
+
 <a class="whatsapp-float" href="https://wa.me/918185961687?text=Hello%20Teja%20Web%20Studio" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">☎</a>
+
 <script>
 const menuBtn=document.getElementById("menuBtn");
 const navMenu=document.getElementById("navMenu");
-menuBtn.addEventListener("click",()=>{navMenu.classList.toggle("active");menuBtn.textContent=navMenu.classList.contains("active")?"✕":"☰";});
-document.querySelectorAll("#navMenu a").forEach(link=>link.addEventListener("click",()=>{navMenu.classList.remove("active");menuBtn.textContent="☰";}));
+
+menuBtn.addEventListener("click",()=>{
+navMenu.classList.toggle("active");
+menuBtn.textContent=navMenu.classList.contains("active")?"✕":"☰";
+});
+
+document.querySelectorAll("#navMenu a").forEach(link=>{
+link.addEventListener("click",()=>{
+navMenu.classList.remove("active");
+menuBtn.textContent="☰";
+});
+});
+
 document.getElementById("year").textContent=new Date().getFullYear();
-window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-window.innerHeight;document.getElementById("progress").style.width=(max>0?window.scrollY/max*100:0)+"%";});
-const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("show");observer.unobserve(entry.target);}});},{threshold:.12});
+
+window.addEventListener("scroll",()=>{
+const max=document.documentElement.scrollHeight-window.innerHeight;
+document.getElementById("progress").style.width=(max>0?window.scrollY/max*100:0)+"%";
+});
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.12});
+
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 </script>
 </body>
