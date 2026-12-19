@@ -1,900 +1,238 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
-<meta name="description" content="TEJA WEB STUDIO creates modern, premium and responsive websites for businesses, shops and brands.">
-<title>TEJA WEB STUDIO | Premium Digital Experiences</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071227">
+<meta name="description" content="TEJA WEB STUDIO creates responsive business websites, wedding invitations, gaming websites and creative digital experiences. Explore six project demos and discuss your website with TEJ AI.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TEJA WEB STUDIO — Digital experiences">
+<meta property="og:description" content="Explore our portfolio and create a website that fits your idea.">
+<meta property="og:url" content="https://teja1437399.github.io/Teja-web-studio-/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://teja1437399.github.io/Teja-web-studio-/">
+<title>TEJA WEB STUDIO | Creative Web Design & Development</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"TEJA WEB STUDIO","url":"https://teja1437399.github.io/Teja-web-studio-/","description":"Creative website design and development studio."}</script>
 <style>
-:root{
-  --bg:#080808;
-  --surface:#111;
-  --gold:#d8b878;
-  --gold-light:#f1dba8;
-  --white:#f7f3eb;
-  --muted:#aaa39a;
-  --line:rgba(216,184,120,.2);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  background:var(--bg);
-  color:var(--white);
-  font-family:'DM Sans',sans-serif;
-  overflow-x:hidden;
-}
-a{text-decoration:none;color:inherit}
-button{font:inherit}
-.container{width:min(1120px,90%);margin:auto}
-.gold{color:var(--gold)}
-.section{padding:100px 0}
-.section-tag{
-  color:var(--gold);
-  letter-spacing:4px;
-  text-transform:uppercase;
-  font-size:11px;
-  margin-bottom:15px;
-}
-.section-title{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(34px,5vw,52px);
-  font-weight:600;
-  margin-bottom:18px;
-}
-.section-desc{
-  color:var(--muted);
-  max-width:650px;
-  line-height:1.8;
-}
-header{
-  position:fixed;
-  top:0;left:0;width:100%;
-  z-index:1000;
-  background:rgba(8,8,8,.88);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--line);
-}
-.nav{
-  min-height:76px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-.logo{
-  font-size:17px;
-  font-weight:800;
-  letter-spacing:2px;
-}
-.logo span{color:var(--gold)}
-.nav-links{
-  display:flex;
-  align-items:center;
-  gap:27px;
-}
-.nav-links a{
-  color:#c8c1b6;
-  font-size:13px;
-  transition:.3s;
-}
-.nav-links a:hover{color:var(--gold)}
-.menu-btn{
-  display:none;
-  background:none;
-  color:var(--gold);
-  border:1px solid var(--line);
-  padding:9px 12px;
-  border-radius:8px;
-}
-.hero{
-  min-height:100vh;
-  display:flex;
-  align-items:center;
-  position:relative;
-  overflow:hidden;
-  padding:130px 0 80px;
-}
-.hero:before{
-  content:"";
-  position:absolute;
-  width:600px;height:600px;
-  right:-180px;top:10%;
-  background:radial-gradient(circle,rgba(216,184,120,.13),transparent 68%);
-  pointer-events:none;
-}
-.hero-content{position:relative;z-index:2;max-width:850px}
-.hero-label{
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  color:var(--gold);
-  border:1px solid var(--line);
-  padding:10px 16px;
-  border-radius:30px;
-  font-size:11px;
-  letter-spacing:2px;
-  margin-bottom:28px;
-}
-.hero-label:before{
-  content:"";
-  width:7px;height:7px;
-  background:var(--gold);
-  border-radius:50%;
-  box-shadow:0 0 12px var(--gold);
-}
-.hero h1{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(48px,8vw,92px);
-  line-height:1.08;
-  font-weight:600;
-  margin-bottom:24px;
-}
-.hero h1 span{
-  color:var(--gold);
-  display:block;
-}
-.hero p{
-  color:var(--muted);
-  max-width:590px;
-  font-size:16px;
-  line-height:1.9;
-  margin-bottom:32px;
-}
-.buttons{display:flex;gap:14px;flex-wrap:wrap}
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  padding:14px 23px;
-  border-radius:7px;
-  font-size:13px;
-  font-weight:700;
-  transition:.3s;
-}
-.btn-gold{
-  background:linear-gradient(135deg,var(--gold-light),var(--gold));
-  color:#17120a;
-}
-.btn-gold:hover{
-  transform:translateY(-4px);
-  box-shadow:0 12px 30px rgba(216,184,120,.2);
-}
-.btn-outline{
-  border:1px solid var(--line);
-  color:var(--gold);
-}
-.btn-outline:hover{
-  background:rgba(216,184,120,.1);
-  transform:translateY(-4px);
-}
-.hero-bottom{
-  display:flex;
-  gap:45px;
-  flex-wrap:wrap;
-  margin-top:65px;
-}
-.hero-stat strong{
-  display:block;
-  font-family:'Playfair Display',serif;
-  color:var(--gold);
-  font-size:27px;
-}
-.hero-stat span{
-  color:var(--muted);
-  font-size:11px;
-  letter-spacing:1px;
-}
-.about-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:55px;
-  align-items:center;
-}
-.about-panel{
-  padding:38px;
-  border:1px solid var(--line);
-  border-radius:16px;
-  background:linear-gradient(145deg,#17140f,#0d0d0d);
-  position:relative;
-  overflow:hidden;
-}
-.about-panel:after{
-  content:"";
-  position:absolute;
-  width:180px;height:180px;
-  right:-70px;bottom:-70px;
-  border:1px solid rgba(216,184,120,.2);
-  border-radius:50%;
-}
-.about-mark{
-  font-family:'Playfair Display',serif;
-  font-size:76px;
-  color:var(--gold);
-  line-height:1;
-}
-.about-panel h3{
-  font-family:'Playfair Display',serif;
-  font-size:27px;
-  margin:18px 0 12px;
-}
-.about-panel p,.about-copy p{
-  color:var(--muted);
-  line-height:1.9;
-  font-size:14px;
-}
-.about-copy p{margin-bottom:16px}
-.services-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-  margin-top:42px;
-}
-.service-card{
-  background:var(--surface);
-  border:1px solid #25221c;
-  border-radius:13px;
-  padding:27px;
-  transition:.35s;
-}
-.service-card:hover{
-  transform:translateY(-8px);
-  border-color:var(--gold);
-  background:#17140f;
-}
-.service-icon{
-  font-size:29px;
-  margin-bottom:20px;
-}
-.service-card h3{
-  font-family:'Playfair Display',serif;
-  font-size:21px;
-  margin-bottom:12px;
-}
-.service-card p{
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.8;
-}
-.skills-wrap{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:30px;
-}
-.skill{
-  border:1px solid var(--line);
-  color:#ddd2bd;
-  padding:11px 17px;
-  border-radius:30px;
-  font-size:12px;
-  background:#111;
-}
-.projects-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:23px;
-  margin-top:42px;
-}
-.project-card{
-  background:#101010;
-  border:1px solid #29251d;
-  border-radius:16px;
-  overflow:hidden;
-  transition:.35s;
-}
-.project-card:hover{
-  transform:translateY(-7px);
-  border-color:var(--gold);
-  box-shadow:0 18px 45px rgba(0,0,0,.35);
-}
-.project-art{
-  min-height:220px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  position:relative;
-  overflow:hidden;
-  padding:25px;
-}
-.project-art:before{
-  content:"";
-  position:absolute;
-  width:250px;height:250px;
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:50%;
-}
-.art-wedding{
-  background:radial-gradient(circle at center,#4b3b20,#17120a 70%);
-}
-.wedding-design{
-  width:155px;height:175px;
-  border:1px solid #d9bd82;
-  background:linear-gradient(145deg,#241b0e,#100d08);
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:15px;
-  box-shadow:0 0 35px rgba(216,184,120,.18);
-  transform:rotate(-3deg);
-  position:relative;
-  z-index:1;
-}
-.wedding-design small{
-  color:#d9bd82;
-  letter-spacing:3px;
-  font-size:8px;
-}
-.wedding-design strong{
-  font-family:'Playfair Display',serif;
-  font-size:22px;
-  color:#f1dba8;
-  margin:12px 0;
-}
-.wedding-design span{font-size:9px;color:#c6b58f}
-.art-games{
-  background:radial-gradient(circle at center,#332052,#100b19 72%);
-}
-.game-art{
-  position:relative;
-  z-index:1;
-  text-align:center;
-}
-.game-controller{
-  font-size:82px;
-  filter:drop-shadow(0 0 22px rgba(178,100,255,.65));
-  animation:float 3s ease-in-out infinite;
-}
-.game-art strong{
-  display:block;
-  color:#e3c8ff;
-  font-size:24px;
-  letter-spacing:3px;
-  margin-top:8px;
-  text-shadow:0 0 18px #9c4dff;
-}
-.game-art small{
-  color:#c4a1eb;
-  letter-spacing:4px;
-  font-size:9px;
-}
-.art-store{background:radial-gradient(circle,#25412c,#0d160f 75%)}
-.art-grocery{background:radial-gradient(circle,#54401e,#171207 75%)}
-.art-restaurant{background:radial-gradient(circle,#51251d,#170b09 75%)}
-.art-bakery{background:radial-gradient(circle,#563a2c,#180f0b 75%)}
-.generic-art{
-  text-align:center;
-  position:relative;
-  z-index:1;
-}
-.generic-art .emoji{font-size:65px;display:block;margin-bottom:10px}
-.generic-art strong{
-  font-family:'Playfair Display',serif;
-  font-size:23px;
-}
-.project-info{padding:25px}
-.project-top{
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  align-items:center;
-  margin-bottom:13px;
-}
-.project-top h3{
-  font-family:'Playfair Display',serif;
-  font-size:22px;
-}
-.project-tag{
-  color:var(--gold);
-  font-size:9px;
-  letter-spacing:1px;
-  border:1px solid var(--line);
-  padding:6px 9px;
-  border-radius:20px;
-  white-space:nowrap;
-}
-.project-info p{
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.8;
-  margin-bottom:20px;
-}
-.project-link{
-  color:var(--gold);
-  font-size:12px;
-  font-weight:700;
-  display:inline-flex;
-  gap:8px;
-  align-items:center;
-}
-.project-link:hover{gap:14px}
-.process-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:18px;
-  margin-top:42px;
-}
-.process-card{
-  border-top:1px solid var(--line);
-  padding-top:23px;
-}
-.process-card span{
-  color:var(--gold);
-  font-family:'Playfair Display',serif;
-  font-size:35px;
-}
-.process-card h3{margin:13px 0;font-size:16px}
-.process-card p{
-  color:var(--muted);
-  font-size:12px;
-  line-height:1.8;
-}
-.faq-list{
-  max-width:800px;
-  margin-top:35px;
-}
-details{
-  border-bottom:1px solid var(--line);
-  padding:20px 0;
-}
-summary{
-  cursor:pointer;
-  font-size:15px;
-  font-weight:600;
-  color:#eee5d6;
-}
-details p{
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.8;
-  margin-top:14px;
-}
-.contact-box{
-  background:linear-gradient(135deg,#1b1710,#0e0e0e);
-  border:1px solid var(--line);
-  border-radius:18px;
-  padding:55px 35px;
-  text-align:center;
-}
-.contact-box h2{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(34px,5vw,52px);
-  margin-bottom:17px;
-}
-.contact-box p{
-  color:var(--muted);
-  max-width:550px;
-  margin:0 auto 28px;
-  line-height:1.8;
-  font-size:14px;
-}
-.contact-box .buttons{justify-content:center}
-footer{
-  border-top:1px solid var(--line);
-  padding:28px 0;
-  color:var(--muted);
-  font-size:12px;
-}
-.footer-inner{
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  flex-wrap:wrap;
-}
-.whatsapp-float{
-  position:fixed;
-  right:22px;bottom:22px;
-  z-index:999;
-  width:55px;height:55px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  background:#20c76a;
-  color:white;
-  font-size:25px;
-  box-shadow:0 8px 25px rgba(32,199,106,.3);
-  transition:.3s;
-}
-.whatsapp-float:hover{transform:scale(1.1)}
-.reveal{
-  opacity:0;
-  transform:translateY(28px);
-  transition:opacity .8s ease,transform .8s ease;
-}
-.reveal.visible{opacity:1;transform:translateY(0)}
-@keyframes float{
-  0%,100%{transform:translateY(0)}
-  50%{transform:translateY(-13px)}
-}
-@media(max-width:800px){
-  .nav-links{
-    display:none;
-    position:absolute;
-    top:76px;left:0;width:100%;
-    background:#0d0d0d;
-    padding:25px 5%;
-    flex-direction:column;
-    align-items:flex-start;
-    border-bottom:1px solid var(--line);
-  }
-  .nav-links.active{display:flex}
-  .menu-btn{display:block}
-  .about-grid{grid-template-columns:1fr;gap:30px}
-  .services-grid{grid-template-columns:repeat(2,1fr)}
-  .process-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:560px){
-  .section{padding:75px 0}
-  .hero{min-height:auto;padding:145px 0 75px}
-  .hero h1{font-size:49px}
-  .hero-bottom{gap:25px;margin-top:45px}
-  .services-grid,.projects-grid{grid-template-columns:1fr}
-  .process-grid{grid-template-columns:1fr 1fr}
-  .project-art{min-height:195px}
-  .contact-box{padding:40px 20px}
-  .project-top{align-items:flex-start;flex-direction:column}
-  .footer-inner{flex-direction:column}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{
-    scroll-behavior:auto!important;
-    animation:none!important;
-    transition:none!important;
-  }
-}
+:root{color-scheme:dark;--bg:#060c19;--panel:#0c172a;--ink:#f1f6ff;--muted:#a7b6cf;--blue:#64b5ff;--cyan:#57e1f4;--line:#263c56;--max:1160px;--header:74px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 12px)}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}button,input,select{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}button:disabled{cursor:not-allowed;opacity:.5}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.15;letter-spacing:-.035em}p{color:var(--muted)}img{max-width:100%}[hidden]{display:none!important}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.section{padding:100px 0;scroll-margin-top:20px}.section-head{max-width:690px;margin-bottom:35px}.section-head h2{font-size:clamp(30px,4.8vw,52px);margin-bottom:13px}.accent{color:var(--blue)}.section-head p{max-width:620px}.skip{position:fixed;top:8px;left:8px;transform:translateY(-150%);background:#fff;color:#000;padding:10px;z-index:2000}.skip:focus{transform:none}
+.progress{position:fixed;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,#397bff,#62e9fb);transform:scaleX(0);transform-origin:left;z-index:1003}
+header{position:sticky;top:0;z-index:100;background:#081222ed;border-bottom:1px solid #172c45;backdrop-filter:blur(12px)}.nav{display:flex;align-items:center;justify-content:space-between;min-height:var(--header);gap:20px}.logo{font-weight:800;font-size:14px;letter-spacing:.12em;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}.logo-mark{display:grid;place-items:center;width:39px;height:39px;border-radius:11px;background:linear-gradient(145deg,#8ae9ff,#376af1);box-shadow:0 0 28px #2977ff44;color:#06142a;font-weight:900;font-size:23px;letter-spacing:-.1em}.logo em{color:var(--blue);font-style:normal}.nav-links{display:flex;gap:22px;align-items:center}.nav-links a{font-size:13px;color:var(--muted);font-weight:600;white-space:nowrap}.nav-links a:hover,.nav-links a.active{color:var(--cyan)}.nav-links .contact-link{color:#e9f1ff;border:1px solid #396298;border-radius:8px;padding:9px 15px}.menu-btn{display:none;background:#152740;color:var(--ink);border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:20px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:630px;display:grid;align-items:center;padding:86px 0 72px;background:linear-gradient(135deg,#081329,#080f20 60%,#0a1730)}.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;background-image:linear-gradient(#2c54802d 1px,transparent 1px),linear-gradient(90deg,#2c54802d 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to right,transparent,#000)}.aurora{position:absolute;z-index:-1;inset:-45%;pointer-events:none;background:conic-gradient(from 120deg at 60% 55%,transparent 0deg,#1254a335 65deg,transparent 115deg,#1c809c39 165deg,transparent 210deg,#2839b244 275deg,transparent 340deg);filter:blur(38px);animation:aurora 18s ease-in-out infinite alternate;transform-origin:60% 60%}.stars{position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(circle at 6% 16%,#a0dfff 0 1px,transparent 1.8px),radial-gradient(circle at 77% 9%,#8fc6ff 0 1px,transparent 1.8px),radial-gradient(circle at 35% 72%,#73adff 0 1px,transparent 1.8px),radial-gradient(circle at 92% 52%,#f0faff 0 1px,transparent 1.6px);background-size:199px 173px,227px 211px,253px 269px,310px 321px;opacity:.45;animation:drift 25s linear infinite}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:30px}.hero-copy{position:relative;z-index:1;animation:enter .8s ease both}.intro{font-size:14px;font-weight:650;letter-spacing:.08em;color:#c2dfff;margin-bottom:16px;display:flex;align-items:center;gap:9px}.intro:before{content:"";width:8px;height:8px;border-radius:100%;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}.hero h1{font-size:clamp(46px,6.1vw,88px);line-height:1.03;letter-spacing:-.066em;margin-bottom:22px;font-weight:790}.hero h1 span{display:block;background:linear-gradient(110deg,#80d0ff,#4988ff 70%,#a8c3ff);background-clip:text;-webkit-background-clip:text;color:transparent}.role{font-size:clamp(18px,2.3vw,24px);font-weight:650;color:#a5dfff;margin:0 0 15px;min-height:1.65em}.cursor{display:inline-block;color:var(--cyan);animation:blink 1s step-end infinite}.hero-copy>p{max-width:560px;font-size:16px;line-height:1.85}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-flex;min-height:48px;padding:12px 20px;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:14px;border:1px solid transparent;border-radius:10px;transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(125deg,#6bd6ff,#4578f3);color:#061026;box-shadow:0 10px 35px #337bff35}.secondary{background:#15274399;border-color:#3c5c85;color:#f0f6ff}.secondary:hover{background:#1e385b}
+.orb-stage{min-width:0;display:grid;place-items:center;position:relative;align-self:stretch;min-height:420px;isolation:isolate}.orb-stage:before{content:"";position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#2378fc33 0,transparent 66%);filter:blur(15px)}.orbit-assembly{position:relative;width:min(100%,450px);aspect-ratio:1;display:grid;place-items:center;perspective:900px;animation:float 7s ease-in-out infinite}.orb{width:57%;aspect-ratio:1;position:relative;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 32% 25%,#d1f8ff 0,#74d7fd 5%,#347de3 19%,#13336c 40%,#071a36 65%,#050b1e 82%);box-shadow:inset -10px -12px 28px #02091a,inset 0 0 26px #78e5ff,0 0 48px #2987ff7a,0 0 100px #1954d44d}.orb:before{content:"";position:absolute;inset:-65%;background:repeating-conic-gradient(from 45deg,transparent 0deg 11deg,#73d7ff26 13deg 14deg,transparent 16deg 26deg);border-radius:50%;animation:spin 23s linear infinite}.orb:after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(ellipse at 45% 38%,transparent 0 12px,#88eaff33 14px,transparent 16px 22px);transform:rotate(-28deg) scale(1.3);mask-image:linear-gradient(125deg,#000,transparent 75%)}.ring{position:absolute;left:9%;top:9%;width:82%;height:82%;border:1.7px solid #a7e6ff99;border-radius:50%;transform-style:preserve-3d;box-shadow:0 0 11px #488dff77,inset 0 0 10px #448aff66;animation:ringSpin 12s linear infinite;--x:65deg;--z:-35deg}.ring:nth-of-type(3){left:2%;top:2%;width:96%;height:96%;border-color:#5a8fff9c;--x:72deg;--z:34deg;animation-duration:17s;animation-direction:reverse}.ring:nth-of-type(4){left:14%;top:14%;width:72%;height:72%;--x:48deg;--z:95deg;animation-duration:11s;border-color:#57e2efaa}.ring:before{content:"";position:absolute;width:11px;height:11px;background:#bcfaff;border-radius:50%;top:-6px;left:50%;box-shadow:0 0 17px 5px #63d7ff}.orb-stage .halo{position:absolute;width:76%;aspect-ratio:1;border:1px dashed #6bb6ed2f;border-radius:50%;animation:spin 40s linear infinite}.orb-caption{position:absolute;bottom:6%;font-size:11px;color:#9bb8d9;letter-spacing:.18em;text-align:center}
+@keyframes ringSpin{from{transform:rotateZ(var(--z)) rotateX(var(--x)) rotateZ(0)}to{transform:rotateZ(var(--z)) rotateX(var(--x)) rotateZ(360deg)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-13px)}}@keyframes enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes blink{50%{opacity:0}}@keyframes aurora{to{transform:rotate(22deg) scale(1.16) translate(1%,3%)}}@keyframes drift{to{background-position:199px 173px,227px 211px,253px 269px,310px 321px}}
+.stats-band{border-block:1px solid #203852;background:#0c1729}.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:27px 0;gap:14px}.stat{padding:4px 20px;border-left:1px solid var(--line)}.stat:first-child{border:0;padding-left:0}.stat strong{display:block;font-size:clamp(28px,4vw,44px);line-height:1.2;color:#a4dfff;font-weight:750;font-variant-numeric:tabular-nums}.stat span{font-size:13px;color:var(--muted)}
+.glass{background:linear-gradient(142deg,#15263e,#0c1729);border:1px solid #263d58;border-radius:18px;box-shadow:0 12px 35px #0002}.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}.about-panel{display:flex;min-height:290px;flex-direction:column;justify-content:flex-end;padding:32px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 5%,#205fa777,transparent 58%),linear-gradient(135deg,#162e50,#0b182a)}.about-mark{color:#8dcfff;font-size:84px;line-height:1;font-weight:850;letter-spacing:-.1em;text-shadow:0 0 35px #478efa88;margin-bottom:20px}.about-panel h3{font-size:24px;margin-bottom:8px}.about-copy h2{font-size:clamp(32px,4.5vw,48px);margin-bottom:19px}.about-copy p{margin-bottom:12px}.feature-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.skill,.feature-list span{background:#10233c;border:1px solid #2a4668;padding:9px 14px;border-radius:999px;font-size:13px;color:#d0e3f7}
+.alternate{background:#091323;border-block:1px solid #192d43}.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service-card{padding:25px;transition:transform .25s,border-color .25s}.service-card:hover{transform:translateY(-5px);border-color:#568ed4}.service-symbol{display:grid;place-items:center;width:46px;height:46px;background:#163354;border:1px solid #305c91;border-radius:12px;color:#89d6ff;font-size:25px;line-height:1;margin-bottom:19px}.service-card h3{font-size:20px;margin-bottom:10px}.service-card p{font-size:14px}.skills-wrap{display:flex;gap:10px;flex-wrap:wrap;max-width:850px}.skill{font-size:14px;padding:11px 17px}
+.projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.project-card{min-width:0;border:1px solid #2b425d;background:linear-gradient(145deg,#14243a,#0b1629);border-radius:17px;overflow:hidden;transition:transform .28s,border-color .28s,box-shadow .28s;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--lift,0px));will-change:auto}.project-card:hover{--lift:-5px;border-color:#5795e7;box-shadow:0 18px 50px #1a5bae25}.project-card:focus-within{border-color:#7fcaff}.project-art{height:238px;overflow:hidden;display:grid;place-items:center;padding:24px 40px;position:relative;background:radial-gradient(ellipse at 50% 25%,var(--art-glow),#101a29 84%)}.wedding{--art-glow:#8b7451;--paper:#f6e9ce;--art-ink:#674725;--art-accent:#ad8250;--art-dark:#342518}.games{--art-glow:#473eb6;--paper:#1d204c;--art-ink:#e5dbff;--art-accent:#8f75ff;--art-dark:#111a43}.store{--art-glow:#386c8c;--paper:#e6f3f9;--art-ink:#174b66;--art-accent:#286b9f;--art-dark:#123046}.grocery{--art-glow:#35775e;--paper:#e0f1d8;--art-ink:#245338;--art-accent:#4c914a;--art-dark:#1a3927}.restaurant{--art-glow:#975549;--paper:#fff0d7;--art-ink:#722f26;--art-accent:#bc6550;--art-dark:#43241d}.bakery{--art-glow:#996b88;--paper:#fff1ee;--art-ink:#7b3c5b;--art-accent:#b75b85;--art-dark:#4f293b}.mock-browser{position:relative;width:100%;max-width:395px;min-width:0;border:1px solid #b0ddff55;border-radius:9px;overflow:hidden;box-shadow:0 15px 30px #0007;transform:perspective(800px) rotateX(8deg) rotateY(-9deg) rotateZ(-1deg);transition:transform .4s;background:var(--paper);color:var(--art-ink);pointer-events:none}.project-card:hover .mock-browser{transform:perspective(800px) rotateX(0) rotateY(0) rotateZ(0) scale(1.035)}.mock-toolbar{height:20px;background:#1d2a3b;display:flex;align-items:center;gap:4px;padding:0 9px}.mock-toolbar i{width:5px;height:5px;background:#6d8eab;border-radius:50%}.mock-toolbar span{height:6px;width:44%;background:#506078;border-radius:9px;margin:auto}.mock-page{padding:9px 13px 10px}.mock-nav{display:flex;justify-content:space-between;align-items:center;font-size:8px;gap:5px;line-height:1.15;margin-bottom:10px}.mock-nav b{font-size:8px}.mock-nav span{font-size:6px;opacity:.7;white-space:nowrap}.mock-content{display:grid;grid-template-columns:1.1fr .9fr;gap:7px;align-items:center;min-height:100px}.mock-content small{display:block;font-size:6px;font-weight:800;letter-spacing:.12em;color:inherit}.mock-content strong{display:block;font-size:clamp(12px,2vw,20px);line-height:1.02;letter-spacing:-.03em;margin:5px 0;font-family:Georgia,serif}.games .mock-content strong,.store .mock-content strong{font-family:system-ui,sans-serif;font-weight:800}.mock-content p{font-size:7px;color:inherit;opacity:.8;line-height:1.25;margin:5px 0}.mock-cta{display:inline-block;font-size:6px;color:white;background:var(--art-accent);border-radius:4px;padding:3px 7px}.mock-art{min-height:92px;border-radius:7px;background:radial-gradient(ellipse at 30% 20%,var(--art-accent),var(--art-dark));display:grid;place-items:center;position:relative;overflow:hidden}.mock-art span{color:var(--paper);font-size:46px;line-height:1;text-shadow:0 0 18px #fff7}.mock-art i{position:absolute;width:80%;aspect-ratio:1;border:1px solid #fff6;border-radius:50%}.mock-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:9px}.mock-tiles i{height:18px;background:var(--art-accent);opacity:.23;border-radius:3px}.project-info{padding:23px}.project-meta{color:#93bdf3;font-size:12px;font-weight:600;margin-bottom:8px}.project-meta span{color:#637d9e}.project-info h3{font-size:23px;margin-bottom:10px}.project-info p{font-size:14px;min-height:48px}.project-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:19px}.project-actions>a{color:var(--blue);font-weight:750;font-size:14px}.project-actions>a:hover{text-decoration:underline}.preview-btn{border:1px solid #36577d;border-radius:7px;background:#142b46;color:#d9eaff;font-size:13px;padding:7px 11px;min-height:38px}.preview-btn:hover{background:#23456b}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.process-card{border-top:1px solid #31537b;padding-top:20px}.process-card strong{font-size:27px;color:#82c9ff}.process-card h3{font-size:18px;margin:8px 0}.process-card p{font-size:14px}
+.testimonial-box{padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.testimonial-box h3{font-size:23px;margin-bottom:8px}.testimonial-box .btn{flex:none;margin:0}.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.blog-card{padding:25px}.blog-type{font-size:12px;color:var(--blue);font-weight:700}.blog-card h3{font-size:21px;margin:10px 0 18px}.blog-card details{padding:0;border:0}.blog-card details summary{color:#86bcff;font-size:14px}
+.faq-list{max-width:860px}details{border-bottom:1px solid #263c56;padding:17px 5px}summary{font-weight:650;cursor:pointer;color:#e2ecfb;min-height:29px}details p{font-size:14px;margin:12px 0;line-height:1.8}.contact-panel{overflow:hidden;position:relative;padding:50px 35px;text-align:center;background:radial-gradient(ellipse at 50% 100%,#174d8a66,transparent 70%),#101f34}.contact-panel h2{font-size:clamp(32px,5vw,56px);margin-bottom:16px}.contact-panel p{max-width:590px;margin:auto}.contact-panel .buttons{justify-content:center}.contact-panel small{display:block;color:var(--muted);margin-top:18px}.footer{border-top:1px solid #223953;background:#07101e;padding:42px 0 25px}.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px}.footer h3{font-size:14px;margin-bottom:13px;letter-spacing:0}.footer p{font-size:13px;margin-top:13px;max-width:300px}.footer-links{display:grid;gap:8px;font-size:13px;color:#b7c9df}.footer-links a:hover{color:var(--blue)}.footer-bottom{border-top:1px solid #20334a;margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#a1b1c7;font-size:12px}
+.reveal{opacity:1;transform:none}.js .reveal:not(.seen){opacity:0;translate:0 22px}.js .reveal{transition:opacity .65s,translate .65s,transform .28s,border-color .28s,box-shadow .28s}
+dialog{border:1px solid #3b5b83;border-radius:16px;background:#0d1a2e;color:var(--ink);padding:0;width:min(900px,calc(100vw - 28px));max-height:92dvh;box-shadow:0 20px 90px #000b}dialog::backdrop{background:#020612cb}.modal-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;border-bottom:1px solid #29415f}.modal-top h2{font-size:18px;letter-spacing:0}.icon-btn{border:1px solid #355474;background:#152942;color:#edf7ff;border-radius:8px;min-width:38px;min-height:38px;font-size:18px}.preview-frame{display:block;width:100%;height:min(65vh,590px);border:0;background:#fff}.preview-note{font-size:12px;padding:10px 18px}.preview-note a{color:#8acbff;text-decoration:underline}
+.floating{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:120;display:flex;flex-direction:column;align-items:flex-end;gap:10px}.wa-float,.chat-launch{display:inline-flex;align-items:center;justify-content:center;box-shadow:0 5px 24px #0006;border:1px solid #7ac6ff55;min-height:49px;border-radius:999px;font-weight:750}.wa-float{width:47px;min-height:47px;background:#14683c;color:#f0fff5;font-size:20px}.chat-launch{gap:8px;padding:0 15px;background:linear-gradient(135deg,#76dfff,#4a7cff);color:#06152b;animation:softPulse 4s ease-in-out infinite}.bot-face{position:relative;display:inline-grid;place-items:center;background:#091f3e;border:1px solid #a2e8ff;border-radius:9px;width:28px;height:23px;color:#95e8ff;font-size:16px;letter-spacing:2px;line-height:1;font-weight:900}.bot-face:before{content:"";position:absolute;top:-5px;left:50%;width:2px;height:4px;background:#c7f1ff}.chat-launch .bot-face{width:26px}.chat-panel{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:80px;width:min(370px,calc(100vw - 32px));height:min(580px,calc(100vh - 100px));height:min(580px,calc(100dvh - 100px));display:flex;flex-direction:column;z-index:125;background:#0c192c;color:#edf6ff;border:1px solid #4275ad;border-radius:18px;box-shadow:0 18px 80px #000b;overflow:hidden}.chat-header{display:flex;align-items:center;gap:10px;padding:13px 14px;background:linear-gradient(110deg,#153759,#18325a);border-bottom:1px solid #3b5e88}.chat-header h2{font-size:17px;letter-spacing:0}.chat-header small{font-size:11px;color:#c0d7ed}.chat-header .icon-btn{margin-left:auto}.chat-language{display:flex;align-items:center;gap:9px;padding:9px 13px;background:#10243b;border-bottom:1px solid #273f5d}.chat-language label{font-size:12px;color:#c0d1e7}.chat-language select{min-width:0;flex:1;color:#f0f7ff;background:#142b48;border:1px solid #3b5e85;padding:5px 7px;border-radius:7px}.chat-content{flex:1;min-height:0;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:9px;overscroll-behavior:contain;scrollbar-color:#365d91 transparent}.bubble{max-width:90%;border-radius:12px;padding:9px 11px;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;align-self:flex-start;background:#18304d;color:#f0f6ff}.bubble.user{background:#2560a6;align-self:flex-end}.chat-option-group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.chat-option,.chat-action{border:1px solid #4375a7;background:#112c49;color:#e6f4ff;padding:8px 10px;border-radius:9px;font-size:12px;text-align:left;line-height:1.4;min-height:36px;max-width:100%;overflow-wrap:anywhere}.chat-option:hover,.chat-action:hover{background:#234a74}.chat-action{display:inline-flex;align-items:center}.chat-action.wa{background:#185c42;border-color:#438d67}.chat-form{display:flex;gap:7px;padding:10px 12px 5px;border-top:1px solid #29415f}.chat-form input{min-width:0;flex:1;border:1px solid #35597f;background:#071427;color:#fff;border-radius:9px;padding:9px;font-size:14px}.chat-form button{background:#6ac2ff;color:#051527;font-weight:800;border:0;border-radius:8px;padding:7px 12px}.chat-foot{padding:3px 12px 9px;font-size:10px;color:#b0c3db;line-height:1.4;display:flex;justify-content:space-between;gap:8px}.reset-btn{border:0;background:none;color:#9ed4ff;font-size:11px;padding:0;text-decoration:underline;flex-shrink:0}@keyframes softPulse{50%{box-shadow:0 0 20px #4995ff65}}
+@media(max-width:900px){:root{--header:66px}.wrap{width:calc(100% - 42px)}.menu-btn{display:block}.nav-links{display:none;position:absolute;left:0;right:0;top:100%;padding:15px 21px;background:#0c1b30;border-bottom:1px solid #314a69;max-height:calc(100dvh - var(--header));overflow:auto;flex-direction:column;gap:3px;align-items:stretch}.nav-links.open{display:flex}.nav-links a{padding:12px 11px;font-size:15px}.hero-grid{gap:14px;grid-template-columns:1.1fr .9fr}.orb-stage{min-height:320px}.orb-caption{bottom:5%}.section{padding:76px 0}.services-grid{grid-template-columns:repeat(2,1fr)}.project-art{height:210px;padding:20px 24px}.project-info{padding:20px}.blog-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.wrap{width:calc(100% - 32px)}.logo{font-size:12px;gap:7px;letter-spacing:.08em}.logo-mark{width:35px;height:35px;font-size:21px}.hero{padding:57px 0 22px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:4px}.hero h1{font-size:clamp(43px,11vw,67px);margin-bottom:17px}.hero-copy>p{font-size:15px}.intro{font-size:12px;margin-bottom:12px}.role{font-size:19px}.orb-stage{min-height:260px;max-height:340px;margin-top:9px}.orbit-assembly{width:min(86%,305px)}.orb-stage .halo{width:min(73%,255px)}.orb-caption{bottom:0}.stats{grid-template-columns:1fr 1fr;padding:19px 0;gap:17px 10px}.stat{padding:4px 12px}.stat:first-child,.stat:nth-child(3){padding-left:0;border-left:0}.stat strong{font-size:34px}.stat span{font-size:12px}.section{padding:64px 0}.section-head{margin-bottom:26px}.about-grid,.projects-grid,.blog-grid{grid-template-columns:1fr;gap:20px}.about-panel{min-height:225px;padding:26px}.about-mark{font-size:66px}.services-grid{grid-template-columns:1fr;gap:12px}.service-card{padding:21px}.project-art{height:220px;padding:20px 33px}.mock-content strong{font-size:18px}.project-info p{min-height:0}.project-info h3{font-size:21px}.process-grid{gap:20px 14px}.contact-panel{padding:35px 20px}.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}.floating{right:12px;bottom:14px}.chat-panel{right:10px;bottom:73px;width:calc(100vw - 20px);height:min(540px,calc(100dvh - 88px))}.chat-panel:focus-within{max-height:calc(100dvh - 84px)}}
+@media(max-width:365px){.logo{font-size:11px}.hero h1{font-size:42px}.btn{padding:11px 13px;font-size:13px}.project-art{height:195px;padding:16px 24px}.process-grid{grid-template-columns:1fr}.chat-foot{font-size:9px}}
+@media(hover:none),(pointer:coarse){.project-card:hover{--lift:0px}.project-card:hover .mock-browser{transform:perspective(800px) rotateX(8deg) rotateY(-9deg) rotateZ(-1deg)}.aurora{filter:blur(25px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.js .reveal:not(.seen){opacity:1;translate:none}.project-card{transform:none}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <div class="container nav">
-    <a href="#home" class="logo">TEJA <span>WEB STUDIO</span></a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
-  </div>
-</header>
-
-<main>
-<section class="hero" id="home">
-  <div class="container">
-    <div class="hero-content">
-      <div class="hero-label">CREATIVE DIGITAL STUDIO</div>
-      <h1>We Build <span>Digital Excellence.</span></h1>
-      <p>
-        Modern websites. Beautiful experiences. Smart digital solutions.
-        We help businesses and creative ideas build a strong online presence.
-      </p>
-      <div class="buttons">
-        <a class="btn btn-gold" href="#projects">Explore Projects ↗</a>
-        <a class="btn btn-outline" href="https://wa.me/918185961687" target="_blank" rel="noopener">Let's Talk ↗</a>
-      </div>
-      <div class="hero-bottom">
-        <div class="hero-stat"><strong>Modern</strong><span>DESIGN APPROACH</span></div>
-        <div class="hero-stat"><strong>Responsive</strong><span>ALL DEVICES</span></div>
-        <div class="hero-stat"><strong>Creative</strong><span>DIGITAL IDEAS</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="about">
-  <div class="container about-grid">
-    <div class="about-panel reveal">
-      <div class="about-mark">T.</div>
-      <h3>Ideas into Digital Experiences.</h3>
-      <p>Creative thinking meets modern web design. Every project gets attention to detail, clarity and purpose.</p>
-    </div>
-    <div class="about-copy reveal">
-      <div class="section-tag">ABOUT THE STUDIO</div>
-      <h2 class="section-title">Design with a <span class="gold">Purpose.</span></h2>
-      <p>TEJA WEB STUDIO is a creative web design initiative focused on building clean, attractive and responsive websites.</p>
-      <p>From business websites to interactive gaming experiences and digital invitations, our goal is to turn ideas into memorable online experiences.</p>
-      <p>We focus on thoughtful design, smooth interactions and mobile-friendly layouts.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="services">
-  <div class="container">
-    <div class="section-tag">WHAT WE CREATE</div>
-    <h2 class="section-title">Our <span class="gold">Services.</span></h2>
-    <p class="section-desc">Digital solutions designed to help ideas and businesses stand out online.</p>
-
-    <div class="services-grid">
-      <article class="service-card reveal">
-        <div class="service-icon">✦</div>
-        <h3>Business Websites</h3>
-        <p>Professional websites for shops, restaurants, bakeries and growing businesses.</p>
-      </article>
-      <article class="service-card reveal">
-        <div class="service-icon">♡</div>
-        <h3>Wedding Websites</h3>
-        <p>Elegant digital wedding invitations with beautiful layouts and event details.</p>
-      </article>
-      <article class="service-card reveal">
-        <div class="service-icon">🎮</div>
-        <h3>Gaming Websites</h3>
-        <p>Interactive gaming experiences with creative layouts and engaging features.</p>
-      </article>
-      <article class="service-card reveal">
-        <div class="service-icon">✧</div>
-        <h3>Landing Pages</h3>
-        <p>Focused landing pages to introduce products, services and special offers.</p>
-      </article>
-      <article class="service-card reveal">
-        <div class="service-icon">⚙</div>
-        <h3>Website Updates</h3>
-        <p>Visual improvements, responsive fixes and new features for existing websites.</p>
-      </article>
-      <article class="service-card reveal">
-        <div class="service-icon">✦</div>
-        <h3>Creative Digital Ideas</h3>
-        <p>Custom web concepts and AI-assisted design ideas for different projects.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="skills">
-  <div class="container">
-    <div class="section-tag">OUR TOOLKIT</div>
-    <h2 class="section-title">Creative meets <span class="gold">Technology.</span></h2>
-    <p class="section-desc">Tools and technologies used to bring digital ideas to life.</p>
-    <div class="skills-wrap reveal">
-      <span class="skill">HTML5</span>
-      <span class="skill">CSS3</span>
-      <span class="skill">JavaScript</span>
-      <span class="skill">Responsive Design</span>
-      <span class="skill">UI Design</span>
-      <span class="skill">Animations</span>
-      <span class="skill">GitHub Pages</span>
-      <span class="skill">AI-Assisted Workflows</span>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="projects">
-  <div class="container">
-    <div class="section-tag">SELECTED WORK</div>
-    <h2 class="section-title">Featured <span class="gold">Projects.</span></h2>
-    <p class="section-desc">A collection of website concepts and digital experiences created by TEJA WEB STUDIO.</p>
-
-    <div class="projects-grid">
-
-      <article class="project-card reveal">
-        <div class="project-art art-wedding">
-          <div class="wedding-design">
-            <small>WEDDING INVITATION</small>
-            <strong>Wedding</strong>
-            <span>A Beautiful Beginning</span>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-top">
-            <h3>Wedding Invitation</h3>
-            <span class="project-tag">WEDDING</span>
-          </div>
-          <p>An elegant digital wedding invitation experience with traditional styling, event information and beautiful details.</p>
-          <a class="project-link" href="https://teja1437399.github.io/shandilya-jyothi-wedding-invitation-/" target="_blank" rel="noopener">View Website ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-art art-games">
-          <div class="game-art">
-            <div class="game-controller">🎮</div>
-            <strong>FUNVERSE</strong>
-            <small>GAMES & ENTERTAINMENT</small>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-top">
-            <h3>Funverse Games</h3>
-            <span class="project-tag">GAMING</span>
-          </div>
-          <p>An interactive gaming website concept featuring browser games, player profile elements and a fun digital experience.</p>
-          <a class="project-link" href="https://teja1437399.github.io/FunVerse-games/" target="_blank" rel="noopener">Play / Visit Website ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-art art-store">
-          <div class="generic-art">
-            <span class="emoji">🛍️</span>
-            <strong>Smart Store</strong>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-top">
-            <h3>Teja Smart Store</h3>
-            <span class="project-tag">E-COMMERCE</span>
-          </div>
-          <p>A modern online store concept designed to present products in a clean and user-friendly layout.</p>
-          <a class="project-link" href="https://teja1437399.github.io/teja-smart-store/" target="_blank" rel="noopener">View Website ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-art art-grocery">
-          <div class="generic-art">
-            <span class="emoji">🛒</span>
-            <strong>Fresh Grocery</strong>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-top">
-            <h3>Sri Lakshmi Grocery</h3>
-            <span class="project-tag">BUSINESS</span>
-          </div>
-          <p>A grocery store website concept with product-focused presentation and easy customer contact options.</p>
-          <a class="project-link" href="https://teja1437399.github.io/Sri-Lakshmi-Grocery-/" target="_blank" rel="noopener">View Website ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-art art-restaurant">
-          <div class="generic-art">
-            <span class="emoji">🍽️</span>
-            <strong>Ruchi Restaurant</strong>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-top">
-            <h3>Ruchi Restaurant</h3>
-            <span class="project-tag">RESTAURANT</span>
-          </div>
-          <p>A restaurant website concept showcasing food, menu information and convenient customer interaction.</p>
-          <a class="project-link" href="https://teja1437399.github.io/ruchi-restaurant/" target="_blank" rel="noopener">View Website ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-art art-bakery">
-          <div class="generic-art">
-            <span class="emoji">🧁</span>
-            <strong>Good Choice Bakery</strong>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-top">
-            <h3>Good Choice Bakery</h3>
-            <span class="project-tag">BAKERY</span>
-          </div>
-          <p>A bakery website demo with a warm visual style and product-focused presentation.</p>
-          <a class="project-link" href="https://teja1437399.github.io/best-of-bakerys-demo/" target="_blank" rel="noopener">View Website ↗</a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section class="section" id="process">
-  <div class="container">
-    <div class="section-tag">HOW WE WORK</div>
-    <h2 class="section-title">Simple. Smart. <span class="gold">Creative.</span></h2>
-    <div class="process-grid">
-      <div class="process-card reveal">
-        <span>01</span>
-        <h3>Understand</h3>
-        <p>We understand the idea, goals and important requirements.</p>
-      </div>
-      <div class="process-card reveal">
-        <span>02</span>
-        <h3>Design</h3>
-        <p>We plan a clean layout that matches the project identity.</p>
-      </div>
-      <div class="process-card reveal">
-        <span>03</span>
-        <h3>Build</h3>
-        <p>We create the website with responsive design and useful features.</p>
-      </div>
-      <div class="process-card reveal">
-        <span>04</span>
-        <h3>Improve</h3>
-        <p>We review the result and make agreed improvements.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="faq">
-  <div class="container">
-    <div class="section-tag">COMMON QUESTIONS</div>
-    <h2 class="section-title">Frequently <span class="gold">Asked.</span></h2>
-    <div class="faq-list">
-      <details>
-        <summary>What type of websites can you create?</summary>
-        <p>Business websites, shop websites, restaurant websites, wedding invitations, gaming websites and landing pages.</p>
-      </details>
-      <details>
-        <summary>Will my website work on mobile phones?</summary>
-        <p>Yes. Responsive layouts are designed to work across mobile phones, tablets and desktop screens.</p>
-      </details>
-      <details>
-        <summary>Can I request design changes?</summary>
-        <p>Yes. Project requirements and agreed changes can be discussed before and during development.</p>
-      </details>
-      <details>
-        <summary>How can I discuss a website project?</summary>
-        <p>Use the WhatsApp or Call Now buttons below to get in touch.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="contact">
-  <div class="container">
-    <div class="contact-box reveal">
-      <div class="section-tag">LET'S CREATE SOMETHING</div>
-      <h2>Have an idea? <span class="gold">Let's build it.</span></h2>
-      <p>Tell us about your idea or business. Let's discuss how a thoughtful website can help bring it online.</p>
-      <div class="buttons">
-        <a class="btn btn-gold" href="https://wa.me/918185961687" target="_blank" rel="noopener">WhatsApp ↗</a>
-        <a class="btn btn-outline" href="tel:+917670963249">Call Now ☎</a>
-      </div>
-    </div>
-  </div>
-</section>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header><div class="wrap nav">
+<a class="logo" href="#home" aria-label="TEJA WEB STUDIO home"><span class="logo-mark" aria-hidden="true">T.</span><span>TEJA <em>WEB STUDIO</em></span></a>
+<button id="menuBtn" class="menu-btn" type="button" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false">☰</button>
+<nav id="navLinks" class="nav-links" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#blog">Blog</a><a class="contact-link" href="#contact">Contact ↗</a></nav>
+</div></header>
+<main id="main">
+<section id="home" class="hero"><div class="aurora" aria-hidden="true"></div><div class="stars" aria-hidden="true"></div><div class="wrap hero-grid">
+<div class="hero-copy"><div class="intro">HELLO, I'M TEJA</div><h1>Building digital <span>experiences.</span></h1><div class="role"><span id="typing">Web Developer</span><span class="cursor" aria-hidden="true">|</span></div><p>Modern websites, creative design and interactive experiences for businesses and ideas that deserve to be seen.</p><div class="buttons"><a class="btn primary" href="#projects">Explore projects ↗</a><button class="btn secondary" id="heroChat" type="button">Talk to TEJ AI</button></div></div>
+<div class="orb-stage" aria-hidden="true"><div class="halo"></div><div class="orbit-assembly"><div class="orb"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+</div></section>
+<div class="stats-band"><div class="wrap stats" aria-label="Studio highlights"><div class="stat"><strong data-count="6">6</strong><span>Project concepts</span></div><div class="stat"><strong data-count="6">6</strong><span>Studio services</span></div><div class="stat"><strong data-count="8">8</strong><span>TEJ AI languages</span></div><div class="stat"><strong data-count="4">4</strong><span>Development steps</span></div></div></div>
+<section class="section" id="about"><div class="wrap about-grid"><div class="glass about-panel reveal"><div class="about-mark" aria-hidden="true">T.</div><h3>Ideas into digital experiences.</h3><p>Thoughtful design, useful features and attention to detail.</p></div><div class="about-copy reveal"><h2>Design with a <span class="accent">purpose.</span></h2><p>TEJA WEB STUDIO is a creative web design initiative focused on clean, attractive, responsive websites.</p><p>From business websites to interactive games and digital invitations, we turn ideas into useful online experiences.</p><div class="feature-list"><span>Mobile friendly</span><span>Modern design</span><span>WhatsApp integration</span></div></div></div></section>
+<section class="section alternate" id="services"><div class="wrap"><div class="section-head reveal"><h2>What we <span class="accent">create.</span></h2><p>Practical digital solutions, designed around your idea.</p></div><div class="services-grid"><article class="service-card glass reveal"><div class="service-symbol" aria-hidden="true">⌘</div><h3>Business websites</h3><p>Clear, professional websites for shops, restaurants, bakeries and growing businesses.</p></article><article class="service-card glass reveal"><div class="service-symbol" aria-hidden="true">♡</div><h3>Wedding websites</h3><p>Elegant digital invitations with event details and beautiful layouts.</p></article><article class="service-card glass reveal"><div class="service-symbol" aria-hidden="true">⊞</div><h3>Gaming websites</h3><p>Creative browser-game experiences and interactive layouts.</p></article><article class="service-card glass reveal"><div class="service-symbol" aria-hidden="true">↗</div><h3>Landing pages</h3><p>Focused pages for products, services and special offers.</p></article><article class="service-card glass reveal"><div class="service-symbol" aria-hidden="true">⟳</div><h3>Website updates</h3><p>Responsive fixes, visual improvements and new features.</p></article><article class="service-card glass reveal"><div class="service-symbol" aria-hidden="true">✦</div><h3>Creative digital ideas</h3><p>Custom web concepts and AI-assisted design workflows.</p></article></div></div></section>
+<section class="section" id="skills"><div class="wrap"><div class="section-head reveal"><h2>Creative meets <span class="accent">technology.</span></h2><p>Our toolkit for building responsive, interactive digital projects.</p></div><div class="skills-wrap reveal"><span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">JavaScript</span><span class="skill">Responsive design</span><span class="skill">UI design</span><span class="skill">Animations</span><span class="skill">GitHub Pages</span><span class="skill">AI-assisted workflows</span></div></div></section>
+<section class="section alternate" id="projects"><div class="wrap"><div class="section-head reveal"><h2>Featured <span class="accent">projects.</span></h2><p>Explore our website concepts and digital experiences. Card artwork is illustrative; open the live websites to see the actual designs.</p></div><div class="projects-grid">
+<article class="project-card reveal" data-category="wedding">
+ <div class="project-art wedding" aria-hidden="true">
+  <div class="mock-browser"><div class="mock-toolbar"><i></i><i></i><i></i><span></span></div><div class="mock-page">
+   <div class="mock-nav"><b>Wedding Invitation</b><span>Home &nbsp; Explore</span></div>
+   <div class="mock-content"><div><small>WEDDING</small><strong>Together, forever.</strong><p>A beautiful beginning</p><span class="mock-cta">Explore invitation</span></div><div class="mock-art"><span>✳</span><i></i></div></div>
+   <div class="mock-tiles"><i></i><i></i><i></i></div>
+  </div></div>
+ </div>
+ <div class="project-info"><div class="project-meta">Wedding <span>·</span> Design concept</div><h3>Wedding Invitation</h3><p>An elegant digital invitation with event details and traditional styling.</p><div class="project-actions"><a href="https://teja1437399.github.io/shandilya-jyothi-wedding-invitation-/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><button class="preview-btn" type="button" data-project="0">Live preview</button></div></div>
+</article>
+<article class="project-card reveal" data-category="gaming">
+ <div class="project-art games" aria-hidden="true">
+  <div class="mock-browser"><div class="mock-toolbar"><i></i><i></i><i></i><span></span></div><div class="mock-page">
+   <div class="mock-nav"><b>Funverse Games</b><span>Home &nbsp; Explore</span></div>
+   <div class="mock-content"><div><small>GAMING</small><strong>PLAY. EXPLORE.</strong><p>Your next adventure awaits</p><span class="mock-cta">Explore games</span></div><div class="mock-art"><span>✦</span><i></i></div></div>
+   <div class="mock-tiles"><i></i><i></i><i></i></div>
+  </div></div>
+ </div>
+ <div class="project-info"><div class="project-meta">Gaming <span>·</span> Design concept</div><h3>Funverse Games</h3><p>An interactive browser gaming website concept and creative digital experience.</p><div class="project-actions"><a href="https://teja1437399.github.io/FunVerse-games/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><button class="preview-btn" type="button" data-project="1">Live preview</button></div></div>
+</article>
+<article class="project-card reveal" data-category="retail">
+ <div class="project-art store" aria-hidden="true">
+  <div class="mock-browser"><div class="mock-toolbar"><i></i><i></i><i></i><span></span></div><div class="mock-page">
+   <div class="mock-nav"><b>Teja Smart Store</b><span>Home &nbsp; Explore</span></div>
+   <div class="mock-content"><div><small>RETAIL</small><strong>Everyday essentials.</strong><p>Discover your next favourite</p><span class="mock-cta">Browse products</span></div><div class="mock-art"><span>▦</span><i></i></div></div>
+   <div class="mock-tiles"><i></i><i></i><i></i></div>
+  </div></div>
+ </div>
+ <div class="project-info"><div class="project-meta">Retail <span>·</span> Design concept</div><h3>Teja Smart Store</h3><p>A modern online store concept with a clean product showcase.</p><div class="project-actions"><a href="https://teja1437399.github.io/teja-smart-store/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><button class="preview-btn" type="button" data-project="2">Live preview</button></div></div>
+</article>
+<article class="project-card reveal" data-category="grocery">
+ <div class="project-art grocery" aria-hidden="true">
+  <div class="mock-browser"><div class="mock-toolbar"><i></i><i></i><i></i><span></span></div><div class="mock-page">
+   <div class="mock-nav"><b>Sri Lakshmi Grocery Store</b><span>Home &nbsp; Explore</span></div>
+   <div class="mock-content"><div><small>GROCERY</small><strong>Fresh from the store.</strong><p>Groceries for every day</p><span class="mock-cta">View collection</span></div><div class="mock-art"><span>✿</span><i></i></div></div>
+   <div class="mock-tiles"><i></i><i></i><i></i></div>
+  </div></div>
+ </div>
+ <div class="project-info"><div class="project-meta">Grocery <span>·</span> Design concept</div><h3>Sri Lakshmi Grocery Store</h3><p>A product-focused grocery website with easy customer contact options.</p><div class="project-actions"><a href="https://teja1437399.github.io/Sri-Lakshmi-Grocery-/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><button class="preview-btn" type="button" data-project="3">Live preview</button></div></div>
+</article>
+<article class="project-card reveal" data-category="restaurant">
+ <div class="project-art restaurant" aria-hidden="true">
+  <div class="mock-browser"><div class="mock-toolbar"><i></i><i></i><i></i><span></span></div><div class="mock-page">
+   <div class="mock-nav"><b>Ruchi Restaurant</b><span>Home &nbsp; Explore</span></div>
+   <div class="mock-content"><div><small>RESTAURANT</small><strong>Made with flavour.</strong><p>Good food. Great moments.</p><span class="mock-cta">Explore menu</span></div><div class="mock-art"><span>◉</span><i></i></div></div>
+   <div class="mock-tiles"><i></i><i></i><i></i></div>
+  </div></div>
+ </div>
+ <div class="project-info"><div class="project-meta">Restaurant <span>·</span> Design concept</div><h3>Ruchi Restaurant</h3><p>A restaurant concept showcasing menu information and convenient enquiries.</p><div class="project-actions"><a href="https://teja1437399.github.io/ruchi-restaurant/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><button class="preview-btn" type="button" data-project="4">Live preview</button></div></div>
+</article>
+<article class="project-card reveal" data-category="bakery">
+ <div class="project-art bakery" aria-hidden="true">
+  <div class="mock-browser"><div class="mock-toolbar"><i></i><i></i><i></i><span></span></div><div class="mock-page">
+   <div class="mock-nav"><b>Good Choice Bakery &amp; Sweets</b><span>Home &nbsp; Explore</span></div>
+   <div class="mock-content"><div><small>BAKERY</small><strong>A little sweetness.</strong><p>Freshly baked happiness</p><span class="mock-cta">Explore treats</span></div><div class="mock-art"><span>✾</span><i></i></div></div>
+   <div class="mock-tiles"><i></i><i></i><i></i></div>
+  </div></div>
+ </div>
+ <div class="project-info"><div class="project-meta">Bakery <span>·</span> Design concept</div><h3>Good Choice Bakery &amp; Sweets</h3><p>A warm bakery website demo for products and business information.</p><div class="project-actions"><a href="https://teja1437399.github.io/best-of-bakerys-demo/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><button class="preview-btn" type="button" data-project="5">Live preview</button></div></div>
+</article></div></div></section>
+<section class="section" id="process"><div class="wrap"><div class="section-head reveal"><h2>Simple. Smart. <span class="accent">Creative.</span></h2><p>How we take your idea from first discussion to a finished website.</p></div><div class="process-grid"><article class="process-card reveal"><strong>01</strong><h3>Understand</h3><p>Discuss your idea, goals and requirements.</p></article><article class="process-card reveal"><strong>02</strong><h3>Design</h3><p>Plan a layout that fits the project identity.</p></article><article class="process-card reveal"><strong>03</strong><h3>Build</h3><p>Create the responsive website and its agreed features.</p></article><article class="process-card reveal"><strong>04</strong><h3>Improve</h3><p>Review the result and refine it before launch.</p></article></div></div></section>
+<section class="section alternate" id="testimonials"><div class="wrap"><div class="section-head reveal"><h2>Client <span class="accent">feedback.</span></h2></div><div class="glass testimonial-box reveal"><div><h3>Reviews coming soon.</h3><p>Verified client feedback will be featured here with permission.</p></div><a class="btn secondary" href="https://wa.me/918185961687?text=Hello%20TEJA%20WEB%20STUDIO%2C%20I%20would%20like%20to%20share%20feedback." target="_blank" rel="noopener noreferrer">Share feedback ↗</a></div></div></section>
+<section class="section" id="blog"><div class="wrap"><div class="section-head reveal"><h2>Ideas &amp; <span class="accent">insights.</span></h2><p>Practical notes about web design, mobile usability and performance.</p></div><div class="blog-grid"><article class="blog-card glass reveal"><span class="blog-type">Design</span><h3>What makes a business website useful?</h3><details><summary>Read article</summary><p>A good website makes key information easy to find. Start with what you offer, your hours, location and a clear contact option. Keep navigation simple and use a layout that is readable on phones. A website is useful when customers can quickly do what they came to do.</p></details></article><article class="blog-card glass reveal"><span class="blog-type">Mobile</span><h3>Designing for every screen</h3><details><summary>Read article</summary><p>Plan small-screen layouts first. Keep text readable, make buttons easy to tap, size photos appropriately and avoid effects that interfere with navigation. Test on phones and tablets before publishing.</p></details></article><article class="blog-card glass reveal"><span class="blog-type">Performance</span><h3>Why a lightweight website matters</h3><details><summary>Read article</summary><p>Use the smallest useful assets, avoid unnecessary libraries and keep animation gentle. Native HTML and CSS can handle many interactions without extra dependencies. Measure your actual site before making speed claims.</p></details></article></div></div></section>
+<section class="section alternate" id="faq"><div class="wrap"><div class="section-head reveal"><h2>Frequently <span class="accent">asked.</span></h2></div><div class="faq-list"><details><summary>What type of websites can you create?</summary><p>Business websites, shops, restaurants, wedding invitations, interactive gaming websites and landing pages.</p></details><details><summary>Will my website work on mobile phones?</summary><p>Responsive layouts are designed to work on phones, tablets and desktop screens.</p></details><details><summary>Can I request design changes?</summary><p>Yes. Requirements and agreed changes can be discussed before and during development.</p></details><details><summary>How much will a website cost?</summary><p>Pricing depends on design and features. Discuss your requirements with the studio for a quote.</p></details><details><summary>How can I discuss a website project?</summary><p>Use TEJ AI to explore your requirements, or contact the studio via WhatsApp or phone.</p></details></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="glass contact-panel reveal"><h2>Have an idea? <span class="accent">Let's build it.</span></h2><p>Tell us about your business or creative project. Let's find the right website for your needs.</p><div class="buttons"><a class="btn primary" href="https://wa.me/918185961687" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a class="btn secondary" href="tel:+917670963249">Call now</a><button class="btn secondary" type="button" id="contactChat">Ask TEJ AI</button></div><small>WhatsApp: +91 81859 61687 &nbsp; · &nbsp; Call: +91 76709 63249</small></div></div></section>
 </main>
-
-<footer>
-  <div class="container footer-inner">
-    <div>© 2026 TEJA WEB STUDIO. All rights reserved.</div>
-    <div>Designed with creativity & purpose.</div>
-  </div>
-</footer>
-
-<a class="whatsapp-float"
-   href="https://wa.me/918185961687"
-   target="_blank"
-   rel="noopener"
-   aria-label="Chat on WhatsApp">✆</a>
-
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div class="footer-brand"><a class="logo" href="#home"><span class="logo-mark" aria-hidden="true">T.</span>TEJA <em>WEB STUDIO</em></a><p>Creative digital experiences, designed with purpose.</p></div><div><h3>Explore</h3><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#process">Process</a></div></div><div><h3>Connect</h3><div class="footer-links"><a href="#testimonials">Testimonials</a><a href="#blog">Blog</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="https://wa.me/918185961687" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> TEJA WEB STUDIO. All rights reserved.</span><a href="#home">Back to top ↑</a></div></div></footer>
+<div class="floating"><a class="wa-float" href="https://wa.me/918185961687" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp">✆</a><button type="button" class="chat-launch" id="chatLaunch" aria-label="Open TEJ AI assistant" aria-controls="chatPanel" aria-expanded="false"><span class="bot-face" aria-hidden="true">••</span> TEJ AI</button></div>
+<section class="chat-panel" id="chatPanel" aria-labelledby="chatTitle" hidden><div class="chat-header"><span class="bot-face" aria-hidden="true">••</span><div><h2 id="chatTitle">TEJ AI</h2><small id="chatSubtitle">Studio website assistant</small></div><button class="icon-btn" type="button" id="chatClose" aria-label="Close assistant">×</button></div><div class="chat-language"><label for="language">Language</label><select id="language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option><option value="kn">ಕನ್ನಡ</option><option value="ml">മലയാളം</option><option value="mr">मराठी</option><option value="bn">বাংলা</option></select></div><div class="chat-content" id="chatContent" role="log" aria-live="polite" aria-relevant="additions"></div><form id="chatForm" class="chat-form" autocomplete="off"><input id="chatInput" type="text" maxlength="220" aria-label="Type a website question" placeholder="Ask about a website…" required><button id="chatSend" type="submit" aria-label="Send">➤</button></form><div class="chat-foot"><span id="chatPrivacy">Rule-based assistant. No data saved here.</span><button class="reset-btn" type="button" id="chatReset">Reset chat</button></div></section>
+<dialog id="previewDialog" aria-labelledby="previewTitle"><div class="modal-top"><h2 id="previewTitle">Project preview</h2><button class="icon-btn" type="button" id="previewClose" aria-label="Close preview">×</button></div><iframe id="previewFrame" class="preview-frame" title="Live project website" sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer"></iframe><p class="preview-note">If the website blocks embedded previews, <a id="previewLink" target="_blank" rel="noopener noreferrer">open the live website in a new tab ↗</a>.</p></dialog>
+<noscript><style>.js .reveal{opacity:1;translate:none}.chat-launch,.preview-btn,#heroChat,#contactChat,.menu-btn{display:none}.nav-links{display:flex;position:static;flex-wrap:wrap;flex-direction:row;padding:5px;max-height:none}.nav{flex-wrap:wrap}</style></noscript>
 <script>
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
+"use strict";
+const PROJECTS=[{"name": "Wedding Invitation", "category": "Wedding", "url": "https://teja1437399.github.io/shandilya-jyothi-wedding-invitation-/"}, {"name": "Funverse Games", "category": "Gaming", "url": "https://teja1437399.github.io/FunVerse-games/"}, {"name": "Teja Smart Store", "category": "Retail", "url": "https://teja1437399.github.io/teja-smart-store/"}, {"name": "Sri Lakshmi Grocery Store", "category": "Grocery", "url": "https://teja1437399.github.io/Sri-Lakshmi-Grocery-/"}, {"name": "Ruchi Restaurant", "category": "Restaurant", "url": "https://teja1437399.github.io/ruchi-restaurant/"}, {"name": "Good Choice Bakery & Sweets", "category": "Bakery", "url": "https://teja1437399.github.io/best-of-bakerys-demo/"}];
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=$('menuBtn'), nav=$('navLinks');
+function menuOpen(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');menu.textContent=open?'×':'☰'}
+menu.addEventListener('click',()=>menuOpen(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menuOpen(false)));
+document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))menuOpen(false)});
+let ticking=false;function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;$('progress').style.transform='scaleX('+Math.max(0,Math.min(1,max>0?scrollY/max:0))+')';ticking=false}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(updateProgress)}},{passive:true});addEventListener('resize',updateProgress);updateProgress();
+if('IntersectionObserver'in window&&!reduce.matches){document.documentElement.classList.add('js');const revealObserver=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');revealObserver.unobserve(e.target)}}),{threshold:.06});document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+const statsObserver=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const element=e.target, count=Number(element.dataset.count);let start;function tick(now){if(!start)start=now;const progress=Math.min(1,(now-start)/700);element.textContent=Math.round(count*progress);if(progress<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);statsObserver.unobserve(element)}),{threshold:.5});document.querySelectorAll('[data-count]').forEach(el=>statsObserver.observe(el));}
+const roles=['Web Developer','Game Developer','Creative Designer'];let roleIndex=0, pos=roles[0].length, deleting=true;
+function typeRole(){if(reduce.matches){$('typing').textContent=roles[0];return}if(document.hidden){setTimeout(typeRole,500);return}const word=roles[roleIndex];if(deleting){pos--;if(pos<=0){roleIndex=(roleIndex+1)%roles.length;deleting=false;pos=0;$('typing').textContent='';setTimeout(typeRole,220);return}}else{pos++;if(pos>=word.length){pos=word.length;deleting=true;$('typing').textContent=word;setTimeout(typeRole,1800);return}}$('typing').textContent=roles[roleIndex].slice(0,pos);setTimeout(typeRole,deleting?42:75)}
+if(!reduce.matches)setTimeout(typeRole,1800);
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduce.matches){document.querySelectorAll('.project-card').forEach(card=>{card.addEventListener('pointermove',e=>{if(reduce.matches)return;const r=card.getBoundingClientRect();card.style.setProperty('--rx',((.5-(e.clientY-r.top)/r.height)*7).toFixed(2)+'deg');card.style.setProperty('--ry',(((e.clientX-r.left)/r.width-.5)*8).toFixed(2)+'deg')});card.addEventListener('pointerleave',()=>{card.style.setProperty('--rx','0deg');card.style.setProperty('--ry','0deg')})})}
+const dialog=$('previewDialog'),frame=$('previewFrame');
+document.querySelectorAll('.preview-btn').forEach(btn=>btn.addEventListener('click',()=>{const item=PROJECTS[Number(btn.dataset.project)];if(!item)return;if(typeof dialog.showModal!=='function'){window.open(item.url,'_blank','noopener');return}$('previewTitle').textContent=item.name;$('previewLink').href=item.url;frame.title='Live preview of '+item.name;frame.src=item.url;dialog.showModal()}));
+$('previewClose').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{frame.src='about:blank'});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+// TEJ AI: deterministic, localized website enquiry assistant. No API or persistent storage.
+// Order: greeting, choose type, choose features, completion, services, pricing, projects,
+// fallback, privacy, reset, placeholder, menu labels, type labels, feature labels, links,
+// demo hint, contact prompt, mobile, timeline, greetings, keyboard guidance.
+const L={
+en:{welcome:"Hi! Welcome to TEJA WEB STUDIO. 😊 How can I help?",type:"What kind of website do you need?",features:"Great! Which features would you like?",done:"Thanks! Your requirements are ready. Contact our studio to discuss a quote. 😊",services:"We build business, wedding, gaming and landing websites, plus website updates.",price:"Pricing depends on your design and features. Let's identify your needs.",projects:"Here are our website projects. Choose one to visit.",fallback:"I can help only with our studio's websites. Choose a topic below.",privacy:"Rule-based assistant. Chat stays in this page; avoid personal details.",reset:"Reset",placeholder:"Ask about a website…",menu:["Plan a website","Services","Pricing","Projects","Contact"],types:["Business / other","Online store","Grocery","Restaurant","Bakery","Wedding","Gaming","Landing page","Website update"],feat:["Basic info + contact","Photos / gallery","Products / menu","WhatsApp enquiries","Discuss custom features"],links:["View demo","WhatsApp studio","Call studio"],demo:"Here's a related demo:",contact:"You can discuss your website with our studio directly.",mobile:"Yes, our designs adapt to phones, tablets and computers.",time:"Timing depends on project requirements. Discuss it with our studio.",hello:"Hi! 😊 Choose a website topic.",guide:"Choose an option or type a website-related word.",handover:"Your selections will be added to the WhatsApp message. You can edit it before sending."},
+te:{welcome:"నమస్కారం! TEJA WEB STUDIOకి స్వాగతం. 😊 ఎలా సహాయం చేయాలి?",type:"మీకు ఎలాంటి వెబ్‌సైట్ కావాలి?",features:"బాగుంది! ఏ ఫీచర్లు కావాలి?",done:"ధన్యవాదాలు! మీ అవసరాలు సిద్ధం. ధర కోసం మా స్టూడియోతో మాట్లాడండి. 😊",services:"బిజినెస్, పెళ్లి, గేమింగ్, ల్యాండింగ్ వెబ్‌సైట్లు, వెబ్‌సైట్ అప్‌డేట్లు చేస్తాము.",price:"డిజైన్, ఫీచర్లపై ధర ఆధారపడుతుంది. ముందుగా మీ అవసరాలు తెలుసుకుందాం.",projects:"మా వెబ్‌సైట్ ప్రాజెక్టులు ఇవి. ఒకటి ఎంచుకుని చూడండి.",fallback:"మా స్టూడియో వెబ్‌సైట్ల గురించి మాత్రమే సహాయం చేయగలను.",privacy:"ఇది నియమాల ఆధారిత బాట్. వ్యక్తిగత వివరాలు ఇవ్వకండి; చాట్ ఇక్కడే ఉంటుంది.",reset:"మళ్లీ మొదలు",placeholder:"వెబ్‌సైట్ గురించి అడగండి…",menu:["వెబ్‌సైట్ ప్లాన్","సేవలు","ధర","ప్రాజెక్టులు","సంప్రదించండి"],types:["బిజినెస్ / ఇతర","ఆన్‌లైన్ స్టోర్","కిరాణా","రెస్టారెంట్","బేకరీ","పెళ్లి","గేమింగ్","ల్యాండింగ్ పేజీ","వెబ్‌సైట్ అప్‌డేట్"],feat:["సమాచారం + సంప్రదింపు","ఫొటోలు / గ్యాలరీ","ఉత్పత్తులు / మెనూ","వాట్సాప్ విచారణలు","ఇతర ఫీచర్లు చర్చిద్దాం"],links:["డెమో చూడండి","వాట్సాప్ చేయండి","కాల్ చేయండి"],demo:"మీకు సరిపోయే డెమో:",contact:"మా స్టూడియోతో నేరుగా వెబ్‌సైట్ గురించి మాట్లాడండి.",mobile:"అవును, ఫోన్, టాబ్లెట్, కంప్యూటర్‌కు సరిపోయే డిజైన్లు చేస్తాము.",time:"సమయం అవసరాలపై ఆధారపడుతుంది. స్టూడియోతో చర్చించండి.",hello:"నమస్కారం! 😊 ఒక అంశాన్ని ఎంచుకోండి.",guide:"ఒక ఎంపికను ఎంచుకోండి లేదా వెబ్‌సైట్‌కు సంబంధించిన పదం రాయండి.",handover:"మీ ఎంపికలు WhatsApp సందేశంలో వస్తాయి. పంపేముందు మార్చుకోవచ్చు."},
+hi:{welcome:"नमस्ते! TEJA WEB STUDIO में स्वागत है। 😊 कैसे मदद करूँ?",type:"आपको किस तरह की वेबसाइट चाहिए?",features:"बढ़िया! कौन-से फीचर चाहिए?",done:"धन्यवाद! आपकी ज़रूरतें तैयार हैं। कीमत के लिए स्टूडियो से बात करें। 😊",services:"हम बिज़नेस, शादी, गेमिंग, लैंडिंग वेबसाइट और वेबसाइट अपडेट बनाते हैं।",price:"कीमत डिज़ाइन और फीचर पर निर्भर है। पहले ज़रूरतें जान लेते हैं।",projects:"ये हमारे वेबसाइट प्रोजेक्ट हैं। किसी एक को चुनें।",fallback:"मैं सिर्फ हमारे स्टूडियो की वेबसाइटों के बारे में मदद कर सकता हूँ।",privacy:"नियम-आधारित बॉट। चैट इसी पेज पर है; निजी जानकारी न दें।",reset:"फिर शुरू करें",placeholder:"वेबसाइट के बारे में पूछें…",menu:["वेबसाइट प्लान","सेवाएँ","कीमत","प्रोजेक्ट","संपर्क"],types:["बिज़नेस / अन्य","ऑनलाइन स्टोर","किराना","रेस्टोरेंट","बेकरी","शादी","गेमिंग","लैंडिंग पेज","वेबसाइट अपडेट"],feat:["जानकारी + संपर्क","फ़ोटो / गैलरी","उत्पाद / मेनू","WhatsApp पूछताछ","अन्य फीचर पर चर्चा"],links:["डेमो देखें","WhatsApp करें","कॉल करें"],demo:"आपके लिए संबंधित डेमो:",contact:"अपनी वेबसाइट के लिए स्टूडियो से सीधे बात करें।",mobile:"हाँ, डिज़ाइन फ़ोन, टैबलेट और कंप्यूटर के लिए अनुकूल हैं।",time:"समय प्रोजेक्ट की ज़रूरतों पर निर्भर है। स्टूडियो से बात करें।",hello:"नमस्ते! 😊 एक विषय चुनें।",guide:"एक विकल्प चुनें या वेबसाइट से जुड़ा शब्द लिखें।",handover:"आपके विकल्प WhatsApp संदेश में जुड़ेंगे। भेजने से पहले बदल सकते हैं।"},
+ta:{welcome:"வணக்கம்! TEJA WEB STUDIO-க்கு வரவேற்கிறோம். 😊 எப்படி உதவலாம்?",type:"எந்த வகையான இணையதளம் வேண்டும்?",features:"அருமை! என்ன அம்சங்கள் வேண்டும்?",done:"நன்றி! உங்கள் தேவைகள் தயாராக உள்ளன. விலை குறித்து ஸ்டுடியோவிடம் பேசுங்கள். 😊",services:"வணிகம், திருமணம், கேமிங், லேண்டிங் பக்கங்கள் மற்றும் இணையதள புதுப்பிப்புகள் செய்கிறோம்.",price:"விலை வடிவமைப்பு மற்றும் அம்சங்களைப் பொறுத்தது. முதலில் தேவைகளை அறியலாம்.",projects:"எங்கள் இணையதள திட்டங்கள் இவை. ஒன்றைத் தேர்ந்தெடுங்கள்.",fallback:"எங்கள் ஸ்டுடியோ இணையதளங்கள் குறித்து மட்டுமே உதவ முடியும்.",privacy:"விதி சார்ந்த பாட். தனிப்பட்ட தகவல் வேண்டாம்; உரையாடல் இப்பக்கத்திலேயே இருக்கும்.",reset:"மீண்டும் தொடங்கு",placeholder:"இணையதளம் பற்றிக் கேளுங்கள்…",menu:["இணையதள திட்டம்","சேவைகள்","விலை","திட்டங்கள்","தொடர்பு"],types:["வணிகம் / மற்றவை","ஆன்லைன் கடை","மளிகை","உணவகம்","பேக்கரி","திருமணம்","கேமிங்","லேண்டிங் பக்கம்","இணையதள புதுப்பிப்பு"],feat:["தகவல் + தொடர்பு","படங்கள் / கேலரி","பொருட்கள் / மெனு","WhatsApp விசாரணை","பிற அம்சங்கள் பேசலாம்"],links:["டெமோ பார்க்க","WhatsApp தொடர்பு","அழைக்க"],demo:"பொருத்தமான டெமோ:",contact:"இணையதளம் குறித்து ஸ்டுடியோவிடம் நேரடியாகப் பேசுங்கள்.",mobile:"ஆம், தொலைபேசி, டேப்லெட் மற்றும் கணினிக்கு ஏற்ற வடிவமைப்பு.",time:"கால அளவு தேவைகளைப் பொறுத்தது. ஸ்டுடியோவிடம் பேசுங்கள்.",hello:"வணக்கம்! 😊 ஒரு தலைப்பைத் தேர்ந்தெடுங்கள்.",guide:"ஒரு தேர்வை அழுத்தவும் அல்லது இணையதளம் சார்ந்த சொல்லை எழுதவும்.",handover:"உங்கள் தேர்வுகள் WhatsApp செய்தியில் சேரும். அனுப்பும் முன் மாற்றலாம்."},
+kn:{welcome:"ನಮಸ್ಕಾರ! TEJA WEB STUDIO ಗೆ ಸ್ವಾಗತ. 😊 ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ?",type:"ನಿಮಗೆ ಯಾವ ರೀತಿಯ ವೆಬ್‌ಸೈಟ್ ಬೇಕು?",features:"ಚೆನ್ನಾಗಿದೆ! ಯಾವ ವೈಶಿಷ್ಟ್ಯಗಳು ಬೇಕು?",done:"ಧನ್ಯವಾದಗಳು! ನಿಮ್ಮ ಅಗತ್ಯಗಳು ಸಿದ್ಧವಾಗಿವೆ. ದರಕ್ಕಾಗಿ ಸ್ಟುಡಿಯೋ ಸಂಪರ್ಕಿಸಿ. 😊",services:"ವ್ಯಾಪಾರ, ಮದುವೆ, ಗೇಮಿಂಗ್, ಲ್ಯಾಂಡಿಂಗ್ ಪುಟ ಮತ್ತು ವೆಬ್‌ಸೈಟ್ ನವೀಕರಣ ಮಾಡುತ್ತೇವೆ.",price:"ದರ ವಿನ್ಯಾಸ ಮತ್ತು ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಅವಲಂಬಿಸಿದೆ. ಮೊದಲು ಅಗತ್ಯ ತಿಳಿಯೋಣ.",projects:"ನಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಯೋಜನೆಗಳು ಇಲ್ಲಿವೆ. ಒಂದನ್ನು ಆಯ್ಕೆ ಮಾಡಿ.",fallback:"ನಮ್ಮ ಸ್ಟುಡಿಯೋದ ವೆಬ್‌ಸೈಟ್‌ಗಳ ಬಗ್ಗೆ ಮಾತ್ರ ಸಹಾಯ ಮಾಡಬಹುದು.",privacy:"ನಿಯಮಾಧಾರಿತ ಸಹಾಯಕ. ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ನೀಡಬೇಡಿ; ಚಾಟ್ ಇಲ್ಲಿಯೇ ಇರುತ್ತದೆ.",reset:"ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ",placeholder:"ವೆಬ್‌ಸೈಟ್ ಬಗ್ಗೆ ಕೇಳಿ…",menu:["ವೆಬ್‌ಸೈಟ್ ಯೋಜನೆ","ಸೇವೆಗಳು","ದರ","ಯೋಜನೆಗಳು","ಸಂಪರ್ಕ"],types:["ವ್ಯಾಪಾರ / ಇತರೆ","ಆನ್‌ಲೈನ್ ಅಂಗಡಿ","ದಿನಸಿ","ರೆಸ್ಟೋರೆಂಟ್","ಬೇಕರಿ","ಮದುವೆ","ಗೇಮಿಂಗ್","ಲ್ಯಾಂಡಿಂಗ್ ಪುಟ","ವೆಬ್‌ಸೈಟ್ ನವೀಕರಣ"],feat:["ಮಾಹಿತಿ + ಸಂಪರ್ಕ","ಚಿತ್ರಗಳು / ಗ್ಯಾಲರಿ","ಉತ್ಪನ್ನಗಳು / ಮೆನು","WhatsApp ವಿಚಾರಣೆ","ಇತರೆ ವೈಶಿಷ್ಟ್ಯಗಳ ಚರ್ಚೆ"],links:["ಡೆಮೊ ನೋಡಿ","WhatsApp ಸಂಪರ್ಕ","ಕರೆ ಮಾಡಿ"],demo:"ಸಂಬಂಧಿತ ಡೆಮೊ:",contact:"ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ಗಾಗಿ ಸ್ಟುಡಿಯೋ ಜೊತೆ ನೇರವಾಗಿ ಮಾತನಾಡಿ.",mobile:"ಹೌದು, ಫೋನ್, ಟ್ಯಾಬ್ಲೆಟ್ ಮತ್ತು ಕಂಪ್ಯೂಟರ್‌ಗೆ ಹೊಂದುವ ವಿನ್ಯಾಸ.",time:"ಸಮಯ ಯೋಜನೆಯ ಅಗತ್ಯಗಳನ್ನು ಅವಲಂಬಿಸಿದೆ. ಸ್ಟುಡಿಯೋ ಸಂಪರ್ಕಿಸಿ.",hello:"ನಮಸ್ಕಾರ! 😊 ವಿಷಯ ಆಯ್ಕೆ ಮಾಡಿ.",guide:"ಆಯ್ಕೆಯನ್ನು ಒತ್ತಿ ಅಥವಾ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಸಂಬಂಧಿಸಿದ ಪದ ಬರೆಯಿರಿ.",handover:"ನಿಮ್ಮ ಆಯ್ಕೆಗಳು WhatsApp ಸಂದೇಶದಲ್ಲಿ ಸೇರುತ್ತವೆ. ಕಳುಹಿಸುವ ಮೊದಲು ಬದಲಾಯಿಸಬಹುದು."},
+ml:{welcome:"നമസ്കാരം! TEJA WEB STUDIO-ലേക്ക് സ്വാഗതം. 😊 എങ്ങനെ സഹായിക്കാം?",type:"ഏത് തരത്തിലുള്ള വെബ്‌സൈറ്റാണ് വേണ്ടത്?",features:"നന്നായി! എന്തൊക്കെ സവിശേഷതകൾ വേണം?",done:"നന്ദി! നിങ്ങളുടെ ആവശ്യങ്ങൾ തയ്യാറായി. വിലയ്ക്ക് സ്റ്റുഡിയോയുമായി സംസാരിക്കൂ. 😊",services:"ബിസിനസ്, വിവാഹം, ഗെയിമിംഗ്, ലാൻഡിംഗ് പേജുകൾ, വെബ്‌സൈറ്റ് അപ്ഡേറ്റുകൾ എന്നിവ ചെയ്യുന്നു.",price:"വില ഡിസൈനും സവിശേഷതകളും അനുസരിച്ചിരിക്കും. ആദ്യം ആവശ്യങ്ങൾ മനസ്സിലാക്കാം.",projects:"ഞങ്ങളുടെ വെബ്‌സൈറ്റ് പ്രോജക്റ്റുകൾ ഇവയാണ്. ഒന്ന് തിരഞ്ഞെടുക്കൂ.",fallback:"ഞങ്ങളുടെ സ്റ്റുഡിയോയുടെ വെബ്‌സൈറ്റുകളെക്കുറിച്ച് മാത്രമേ സഹായിക്കാനാകൂ.",privacy:"നിയമാധിഷ്ഠിത ബോട്ട്. സ്വകാര്യ വിവരങ്ങൾ നൽകരുത്; ചാറ്റ് ഈ പേജിൽ മാത്രം.",reset:"വീണ്ടും തുടങ്ങുക",placeholder:"വെബ്‌സൈറ്റിനെക്കുറിച്ച് ചോദിക്കൂ…",menu:["വെബ്‌സൈറ്റ് പ്ലാൻ","സേവനങ്ങൾ","വില","പ്രോജക്റ്റുകൾ","ബന്ധപ്പെടുക"],types:["ബിസിനസ് / മറ്റുള്ളവ","ഓൺലൈൻ സ്റ്റോർ","പലചരക്ക്","റെസ്റ്റോറന്റ്","ബേക്കറി","വിവാഹം","ഗെയിമിംഗ്","ലാൻഡിംഗ് പേജ്","വെബ്‌സൈറ്റ് അപ്ഡേറ്റ്"],feat:["വിവരം + ബന്ധം","ഫോട്ടോ / ഗാലറി","ഉൽപ്പന്നങ്ങൾ / മെനു","WhatsApp അന്വേഷണം","മറ്റ് സവിശേഷതകൾ ചർച്ച ചെയ്യാം"],links:["ഡെമോ കാണുക","WhatsApp ബന്ധം","വിളിക്കുക"],demo:"ബന്ധപ്പെട്ട ഡെമോ:",contact:"വെബ്‌സൈറ്റിനായി സ്റ്റുഡിയോയുമായി നേരിട്ട് സംസാരിക്കൂ.",mobile:"അതെ, ഫോൺ, ടാബ്‌ലെറ്റ്, കമ്പ്യൂട്ടർ എന്നിവയ്ക്ക് അനുയോജ്യമായ ഡിസൈൻ.",time:"സമയം പ്രോജക്റ്റിന്റെ ആവശ്യങ്ങൾ അനുസരിച്ചിരിക്കും. സ്റ്റുഡിയോയിൽ ചോദിക്കൂ.",hello:"നമസ്കാരം! 😊 ഒരു വിഷയം തിരഞ്ഞെടുക്കൂ.",guide:"ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ വെബ്‌സൈറ്റ് സംബന്ധിച്ച വാക്ക് എഴുതുക.",handover:"തിരഞ്ഞെടുപ്പുകൾ WhatsApp സന്ദേശത്തിൽ ചേർക്കും. അയയ്ക്കുന്നതിന് മുമ്പ് മാറ്റാം."},
+mr:{welcome:"नमस्कार! TEJA WEB STUDIO मध्ये स्वागत आहे. 😊 कशी मदत करू?",type:"तुम्हाला कोणत्या प्रकारची वेबसाइट हवी आहे?",features:"छान! कोणती फीचर्स हवी आहेत?",done:"धन्यवाद! तुमच्या गरजा तयार आहेत. किमतीसाठी स्टुडिओशी बोला. 😊",services:"व्यवसाय, लग्न, गेमिंग, लँडिंग पेजेस आणि वेबसाइट अपडेट्स बनवतो.",price:"किंमत डिझाइन व फीचर्सवर अवलंबून आहे. आधी गरजा समजून घेऊ.",projects:"आमचे वेबसाइट प्रोजेक्ट येथे आहेत. एक निवडा.",fallback:"मी फक्त आमच्या स्टुडिओच्या वेबसाइटबद्दल मदत करू शकतो.",privacy:"नियमाधारित बॉट. वैयक्तिक माहिती देऊ नका; चॅट इथेच राहतो.",reset:"पुन्हा सुरू करा",placeholder:"वेबसाइटबद्दल विचारा…",menu:["वेबसाइट योजना","सेवा","किंमत","प्रोजेक्ट","संपर्क"],types:["व्यवसाय / इतर","ऑनलाइन दुकान","किराणा","रेस्टॉरंट","बेकरी","लग्न","गेमिंग","लँडिंग पेज","वेबसाइट अपडेट"],feat:["माहिती + संपर्क","फोटो / गॅलरी","उत्पादने / मेनू","WhatsApp चौकशी","इतर फीचर्सवर चर्चा"],links:["डेमो पाहा","WhatsApp करा","कॉल करा"],demo:"संबंधित डेमो:",contact:"तुमच्या वेबसाइटसाठी स्टुडिओशी थेट बोला.",mobile:"होय, फोन, टॅबलेट आणि संगणकासाठी योग्य डिझाइन.",time:"वेळ गरजांवर अवलंबून आहे. स्टुडिओशी चर्चा करा.",hello:"नमस्कार! 😊 विषय निवडा.",guide:"पर्याय निवडा किंवा वेबसाइटसंबंधित शब्द लिहा.",handover:"तुमचे पर्याय WhatsApp संदेशात जोडले जातील. पाठवण्यापूर्वी बदलू शकता."},
+bn:{welcome:"নমস্কার! TEJA WEB STUDIO-তে স্বাগতম। 😊 কীভাবে সাহায্য করব?",type:"আপনার কী ধরনের ওয়েবসাইট চাই?",features:"দারুণ! কী কী ফিচার চাই?",done:"ধন্যবাদ! আপনার চাহিদা প্রস্তুত। দামের জন্য স্টুডিওর সঙ্গে কথা বলুন। 😊",services:"ব্যবসা, বিয়ে, গেমিং, ল্যান্ডিং পেজ ও ওয়েবসাইট আপডেট তৈরি করি।",price:"দাম ডিজাইন ও ফিচারের উপর নির্ভর করে। আগে আপনার চাহিদা বুঝে নিই।",projects:"এগুলি আমাদের ওয়েবসাইট প্রকল্প। একটি বেছে নিন।",fallback:"শুধু আমাদের স্টুডিওর ওয়েবসাইট সম্পর্কে সাহায্য করতে পারি।",privacy:"নিয়মভিত্তিক বট। ব্যক্তিগত তথ্য দেবেন না; চ্যাট এই পেজেই থাকে।",reset:"আবার শুরু",placeholder:"ওয়েবসাইট সম্পর্কে জিজ্ঞাসা করুন…",menu:["ওয়েবসাইট পরিকল্পনা","সেবা","দাম","প্রকল্প","যোগাযোগ"],types:["ব্যবসা / অন্যান্য","অনলাইন স্টোর","মুদি দোকান","রেস্তোরাঁ","বেকারি","বিয়ে","গেমিং","ল্যান্ডিং পেজ","ওয়েবসাইট আপডেট"],feat:["তথ্য + যোগাযোগ","ছবি / গ্যালারি","পণ্য / মেনু","WhatsApp অনুসন্ধান","অন্য ফিচার আলোচনা"],links:["ডেমো দেখুন","WhatsApp করুন","কল করুন"],demo:"সম্পর্কিত ডেমো:",contact:"ওয়েবসাইটের জন্য স্টুডিওর সঙ্গে সরাসরি কথা বলুন।",mobile:"হ্যাঁ, ফোন, ট্যাবলেট ও কম্পিউটারের উপযোগী ডিজাইন।",time:"সময় প্রকল্পের চাহিদার উপর নির্ভর করে। স্টুডিওর সঙ্গে কথা বলুন।",hello:"নমস্কার! 😊 একটি বিষয় বেছে নিন।",guide:"একটি বিকল্প বেছে নিন বা ওয়েবসাইট সম্পর্কিত শব্দ লিখুন।",handover:"আপনার পছন্দ WhatsApp বার্তায় যোগ হবে। পাঠানোর আগে পরিবর্তন করতে পারবেন।"}
+};
+const localizedUI={
+ en:["Language","Studio website assistant","Send","Type a website question","Close assistant"],
+ te:["భాష","స్టూడియో వెబ్‌సైట్ సహాయకుడు","పంపండి","వెబ్‌సైట్ ప్రశ్న రాయండి","మూసివేయండి"],
+ hi:["भाषा","स्टूडियो वेबसाइट सहायक","भेजें","वेबसाइट का सवाल लिखें","बंद करें"],
+ ta:["மொழி","ஸ்டுடியோ இணையதள உதவியாளர்","அனுப்பு","இணையதளக் கேள்வி எழுதவும்","மூடு"],
+ kn:["ಭಾಷೆ","ಸ್ಟುಡಿಯೋ ವೆಬ್‌ಸೈಟ್ ಸಹಾಯಕ","ಕಳುಹಿಸಿ","ವೆಬ್‌ಸೈಟ್ ಪ್ರಶ್ನೆ ಬರೆಯಿರಿ","ಮುಚ್ಚಿ"],
+ ml:["ഭാഷ","സ്റ്റുഡിയോ വെബ്‌സൈറ്റ് സഹായി","അയയ്ക്കുക","വെബ്‌സൈറ്റ് ചോദ്യം എഴുതുക","അടയ്ക്കുക"],
+ mr:["भाषा","स्टुडिओ वेबसाइट सहाय्यक","पाठवा","वेबसाइट प्रश्न लिहा","बंद करा"],
+ bn:["ভাষা","স্টুডিও ওয়েবসাইট সহায়ক","পাঠান","ওয়েবসাইটের প্রশ্ন লিখুন","বন্ধ করুন"]
+};
+const langSelect=$('language'),chatPanel=$('chatPanel'),chatContent=$('chatContent'),chatInput=$('chatInput'),chatLauncher=$('chatLaunch');
+let lang='en',stage='menu',selection={type:null,feature:null},lastChatTrigger=chatLauncher,initialized=false;
+const t=()=>L[lang];
+const typesToDemo=[null,2,3,4,5,0,1,null,null];
+function scrollChat(){chatContent.scrollTop=chatContent.scrollHeight}
+function bubble(message,who='bot'){const n=document.createElement('div');n.className='bubble'+(who==='user'?' user':'');n.textContent=message;chatContent.append(n);scrollChat()}
+function options(items,fn){const group=document.createElement('div');group.className='chat-option-group';items.forEach((label,i)=>{const b=document.createElement('button');b.type='button';b.className='chat-option';b.textContent=label;b.addEventListener('click',()=>{if(b.disabled)return;removeOptions();bubble(label,'user');fn(i)});group.append(b)});chatContent.append(group);scrollChat()}
+function removeOptions(){chatContent.querySelectorAll('.chat-option-group').forEach(group=>group.remove())}
+function link(label,url,wa=false){const a=document.createElement('a');a.className='chat-action'+(wa?' wa':'');a.textContent=label;a.href=url;if(url.startsWith('https:')){a.target='_blank';a.rel='noopener noreferrer'}chatContent.append(a);scrollChat()}
+function menuChoices(){stage='menu';options(t().menu,chooseMenu)}
+function selectType(){stage='type';options(t().types,chooseType)}
+function selectFeature(){stage='features';options(t().feat,chooseFeature)}
+function chooseMenu(i){if(i===0){selection={type:null,feature:null};bubble(t().type);selectType()}else if(i===1){bubble(t().services);menuChoices()}else if(i===2){bubble(t().price);selection={type:null,feature:null};bubble(t().type);selectType()}else if(i===3){showProjects()}else{contact(false);menuChoices()}}
+function chooseType(i){selection.type=i;selection.feature=null;const demo=typesToDemo[i];if(demo!==null){bubble(t().demo);link(t().links[0]+' · '+PROJECTS[demo].name,PROJECTS[demo].url)}bubble(t().features);selectFeature()}
+function chooseFeature(i){selection.feature=i;bubble(t().done);contact(true);menuChoices()}
+function contact(withSelections){const has=withSelections&&selection.type!==null&&selection.feature!==null;let message='Hello TEJA WEB STUDIO! I would like to discuss a website.';if(has){message+='\nWebsite type: '+L.en.types[selection.type]+'\nFeatures: '+L.en.feat[selection.feature]+'\nPreferred language: '+langSelect.options[langSelect.selectedIndex].text+'\nPlease share a quote and timeline.';bubble(t().handover)}else{bubble(t().contact)}link(t().links[1]+' · +91 81859 61687','https://wa.me/918185961687?text='+encodeURIComponent(message),true);link(t().links[2]+' · +91 76709 63249','tel:+917670963249')}
+function showProjects(){bubble(t().projects);PROJECTS.forEach(p=>link(p.name+' ↗',p.url));menuChoices()}
+function resetChat(){selection={type:null,feature:null};stage='menu';chatContent.replaceChildren();chatInput.value='';bubble(t().welcome);menuChoices();initialized=true}
+function updateLanguage(){lang=langSelect.value;const ui=localizedUI[lang];chatPanel.lang=lang;document.querySelector('.chat-language label').textContent=ui[0];$('chatSubtitle').textContent=ui[1];$('chatSend').setAttribute('aria-label',ui[2]);chatInput.setAttribute('aria-label',ui[3]);$('chatClose').setAttribute('aria-label',ui[4]);chatInput.placeholder=t().placeholder;$('chatPrivacy').textContent=t().privacy;$('chatReset').textContent=t().reset;resetChat()}
+function openChat(trigger){lastChatTrigger=trigger||chatLauncher;chatPanel.hidden=false;chatLauncher.setAttribute('aria-expanded','true');if(!initialized)updateLanguage();$('chatClose').focus({preventScroll:true});scrollChat()}
+function closeChat(){chatPanel.hidden=true;chatLauncher.setAttribute('aria-expanded','false');lastChatTrigger.focus({preventScroll:true})}
+chatLauncher.addEventListener('click',()=>chatPanel.hidden?openChat(chatLauncher):closeChat());$('heroChat').addEventListener('click',()=>openChat($('heroChat')));$('contactChat').addEventListener('click',()=>openChat($('contactChat')));$('chatClose').addEventListener('click',closeChat);$('chatReset').addEventListener('click',resetChat);langSelect.addEventListener('change',updateLanguage);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!chatPanel.hidden&&!dialog.open)closeChat();else if(nav.classList.contains('open')){menuOpen(false);menu.focus()}}});
+// Recognize common studio questions in each supported language, including mixed English/Telugu.
+const topicWords=[
+ ["website kavali","website venum","web site kavali","website banana","need a website","build a website","create a website","new website","వెబ్‌సైట్ కావాలి","वेबसाइट चाहिए","இணையதளம் வேண்டும்","ವೆಬ್‌ಸೈಟ್ ಬೇಕು","വെബ്‌സൈറ്റ് വേണം","वेबसाइट हवी","ওয়েবসাইট চাই"],
+ ["services","service","sevalu","సేవలు","सेवा","சேவை","ಸೇವೆ","സേവന","সেবা"],
+ ["price","pricing","cost","quote","budget","charge","how much","entha","dhara","dara","ధర","ఖర్చు","ఎంత","कीमत","दाम","वிலை","ದರ","വില","किंमत","দাম"],
+ ["projects","portfolio","demos","demo","ప్రాజెక్టు","డెమో","प्रोजेक्ट","डेमो","திட்டம்","டெமோ","ಯೋಜನೆ","ಡೆಮೊ","പ്രോജക്റ്റ്","ഡെമോ","প্রকল্প","ডেমো"],
+ ["contact","phone","number","call","whatsapp number","sampadinch","సంప్రదించ","నంబర్","కాల్","संपर्क","नंबर","कॉल","தொடர்பு","அழைக்க","ಸಂಪರ್ಕ","ಕರೆ","ബന്ധപ്പെട","വിളിക്കുക","যোগাযোগ","কল"]
+];
+const typeWords=[
+ ["business","company","shop","business website","వ్యాపార","బిజినెస్","వ్యవసాయ","बिज़नेस","दुकान","வணிகம்","ವ್ಯಾಪಾರ","ബിസിനസ്","व्यवसाय","ব্যবসা"],
+ ["online store","ecommerce","e-commerce","smart store","ఆన్‌లైన్ స్టోర్","ऑनलाइन स्टोर","ஆன்லைன் கடை","ಆನ್‌ಲೈನ್ ಅಂಗಡಿ","ഓൺലൈൻ സ്റ്റോർ","ऑनलाइन दुकान","অনলাইন স্টোর"],
+ ["grocery","kirana","grocery store","కిరాణా","కిరానా","किराना","மளிகை","ದಿನಸಿ","പലചരക്ക്","মুদি"],
+ ["restaurant","hotel","food","రెస్టారెంట్","హోటల్","रेस्टोरेंट","रेस्टॉरंट","உணவகம்","ರೆಸ್ಟೋರೆಂಟ್","റെസ്റ്റോറന്റ്","রেস্তোরাঁ"],
+ ["bakery","sweets","బేకరీ","స్వీట్స్","बेकरी","பேக்கரி","ಬೇಕರಿ","ബേക്കറി","বেকারি"],
+ ["wedding","invitation","marriage","pelli","పెళ్లి","వివాహ","शादी","लग्न","திருமணம்","ಮದುವೆ","വിവാഹം","বিয়ে"],
+ ["gaming","game","funverse","గేమ్","गेम","கேமிங்","ಗೇಮ್","ഗെയിം","গেম"],
+ ["landing page","landing","ల్యాండింగ్","लैंडिंग","லேண்டிங்","ಲ್ಯಾಂಡಿಂಗ್","ലാൻഡിംഗ്","लँडिंग","ল্যান্ডিং"],
+ ["update","redesign","upgrade","fix","అప్‌డేట్","अपडेट","புதுப்பி","ನವೀಕರಣ","അപ്ഡേറ്റ്","আপডেট"]
+];
+const featureWords=[
+ ["basic","info","contact details","సమాచారం","जानकारी","தகவல்","ಮಾಹಿತಿ","വിവരം","माहिती","তথ্য"],
+ ["photo","image","gallery","photos","ఫొటో","ఫోటో","గ్యాలరీ","फ़ोटो","फोटो","படம்","ಚಿತ್ರ","ഫോട്ടോ","ছবি"],
+ ["product","menu","catalog","catalogue","ఉత్పత్తి","మెనూ","उत्पाद","मेनू","பொருட்கள்","மெனு","ಉತ್ಪನ್ನ","മെനു","पदार्थ","পণ্য","মেনু"],
+ ["whatsapp","enquiry","enquiry form","వాట్సాప్","व्हाट्सएप","वॉट्सऐप"],
+ ["custom","other","all","everything","ఇతర","అన్నీ","अन्य","सब","பிற","ಇತರೆ","മറ്റ്","इतर","অন্য"]
+];
+function includesWord(s,words){return words.some(w=>{const q=w.toLocaleLowerCase();if(/^[a-z0-9 -]+$/i.test(q)){return (' '+s.replace(/[?!.,:;/]/g,' ')+' ').includes(' '+q+' ')}return s.includes(q)})}
+function findWord(s,rows,labels){const exact=labels.findIndex(x=>x.toLocaleLowerCase()===s);if(exact>=0)return exact;return rows.findIndex(row=>includesWord(s,row))}
+function topicIndex(s){return findWord(s,topicWords,t().menu)}
+function typeIndex(s){const exact=t().types.findIndex(x=>x.toLocaleLowerCase()===s);if(exact>=0)return exact;for(let i=typeWords.length-1;i>=0;i--)if(includesWord(s,typeWords[i]))return i;return -1}
+function handleText(raw){const s=raw.trim().toLocaleLowerCase();if(!s)return;removeOptions();bubble(raw,'user');const topic=topicIndex(s),kind=typeIndex(s);
+ if(stage==='features'){if(topic===2){bubble(t().price);selectFeature();return}if(topic===4){contact(false);selectFeature();return}const feature=findWord(s,featureWords,t().feat);if(feature>=0){chooseFeature(feature);return}if(topic===1){bubble(t().services);selectFeature();return}if(topic===3){bubble(t().projects);PROJECTS.forEach(p=>link(p.name+' ↗',p.url));selectFeature();return}bubble(t().guide);selectFeature();return}
+ if(stage==='type'){if(kind>=0){chooseType(kind);return}if(topic===2){bubble(t().price);selectType();return}if(topic===4){contact(false);selectType();return}if(topic===1){bubble(t().services);selectType();return}bubble(t().guide);selectType();return}
+ if(topic===2||topic===4||topic===1||topic===3){chooseMenu(topic);return}if(kind>=0){selection={type:null,feature:null};chooseType(kind);return}if(topic===0||includesWord(s,['website','web site','వెబ్‌సైట్','वेबसाइट','இணையதளம்','ವೆಬ್‌ಸೈಟ್','വെബ്‌സൈറ്റ്','ওয়েবসাইট'])){if(includesWord(s,['mobile','responsive','phone friendly','tablet','మొబైల్','मोबाइल','மொபைல்','ಮೊಬೈಲ್','മൊബൈൽ','মোবাইল'])){bubble(t().mobile);menuChoices();return}chooseMenu(0);return}if(includesWord(s,['mobile','responsive','tablet','మొబైల్','मोबाइल','மொபைல்','ಮೊಬೈಲ್','മൊബൈൽ','মোবাইল'])){bubble(t().mobile);menuChoices();return}if(includesWord(s,['time','days','delivery','timeline','ఎన్ని రోజులు','సమయం','समय','வேளை','ಸಮಯ','സമയം','वेळ','সময়'])){bubble(t().time);menuChoices();return}if(includesWord(s,['hi','hello','hey','namaste','నమస్కారం','नमस्ते','வணக்கம்','ನಮಸ್ಕಾರ','നമസ്കാരം','नमस्कार','নমস্কার'])){bubble(t().hello);menuChoices();return}bubble(t().fallback);menuChoices()}
+$('chatForm').addEventListener('submit',e=>{e.preventDefault();const value=chatInput.value.trim();if(value){chatInput.value='';handleText(value)}});
 
-menuBtn.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("active");
-  });
-});
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting){
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
-    }
-  });
-},{threshold:0.12});
-
-document.querySelectorAll(".reveal").forEach(element => {
-  observer.observe(element);
-});
 </script>
-
 </body>
 </html>
